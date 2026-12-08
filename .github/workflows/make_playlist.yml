@@ -3,7 +3,7 @@ name: Build M3U Playlist
 on:
   push:
     paths:
-      - "channels.txt"
+      - "*.txt"
       - "generate_m3u.py"
   workflow_dispatch:
 
@@ -29,6 +29,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add playlist.m3u
+          git add -f playlist.m3u
           git diff --staged --quiet || git commit -m "Auto-update playlist.m3u"
           git push
