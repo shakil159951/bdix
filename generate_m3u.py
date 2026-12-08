@@ -18,7 +18,8 @@ def build_m3u():
         if len(parts) < 4:
             continue
 
-        category, name, logo, url = parts[0], parts[1], parts[2], parts[3]
+        # Order: Name | Category | Logo | URL
+        name, category, logo, url = parts[0], parts[1], parts[2], parts[3]
         if not url:
             continue
 
