@@ -1,186 +1,601 @@
-​BTV NATIONAL HD | Bangla | https://i.imgur.com/5OE2FDt.png | http://172.21.22.23:8080/7654321/1234567/45
-ATN.BANGLA.HD | Bangla | https://i.imgur.com/K1HmMRz.png | http://11.11.11.11:8282/ATN.BANGLA.HD/index.m3u8
-CHANNEL.I.HD | Bangla | https://i.imgur.com/X0JJlOX.png | http://11.11.11.11:8282/CHANNEL.I.HD/index.m3u8
-EKUSHEY TV | Bangla | https://i.imgur.com/lRpkGHj.png | http://172.21.22.23:8080/7654321/1234567/49
-NTV.HD | Bangla | https://i.imgur.com/t59sqk1.png | http://11.11.11.11:8282/NTV.HD/index.m3u8
-RTV HD | Bangla | https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rtvat.png | http://172.21.22.23:8080/7654321/1234567/51
-BOISHAKHI TV HD | Bangla | https://i.imgur.com/gxL05Y4.png | http://172.21.22.23:8080/7654321/1234567/52
-BANGLA.VISION.HD | Bangla | https://i.imgur.com/nCWgp38.png | http://172.21.22.23:8080/7654321/1234567/53
-DESH TV | Bangla | https://i.imgur.com/ItrZok1.png | http://172.21.22.23:8080/7654321/1234567/54
-MYTV HD | Bangla | https://i.imgur.com/475qK5T.png | http://172.21.22.23:8080/7654321/1234567/55
-ATN.NEWS.HD | News | https://i.imgur.com/QenemOL.png | http://11.11.11.11:8282/ATN.NEWS.HD/index.m3u8
-MOHONA TV HD | Bangla | https://i.imgur.com/E6doEWH.png | http://172.21.22.23:8080/7654321/1234567/57
-SOMOY.TV.HD | Bangla |  | http://100.64.32.2:8080/live/10092025/10092025/10.m3u8
-INDEPENDENT.TV | Bangla | https://i.imgur.com/POXFhGN.png | http://172.21.22.23:8080/7654321/1234567/59
-CHANNEL.24.HD | Bangla | https://i.imgur.com/4JLkaF7.png | http://172.21.22.23:8080/7654321/1234567/60
-GAZI.TV.HD | Bangla | https://i.imgur.com/2Lzhiq6.png | http://172.21.22.23:8080/7654321/1234567/61
-EKATTOR.TV.HD | Bangla | https://i.imgur.com/zoLwwUK.png | http://11.11.11.11:8282/EKATTOR.TV.HD/index.m3u8
-ASIAN TV HD | Bangla | https://i.imgur.com/k2adSjA.png | http://172.21.22.23:8080/7654321/1234567/63
-SATV HD | Bangla | https://i.imgur.com/tL9kxxB.png | http://172.21.22.23:8080/7654321/1234567/64
-JAMUNA.TV | Bangla | https://www.jamuna.tv/uploads/settings/jtv-logo-whitelogo-1-1754573204.png | http://11.11.11.11:8282/JAMUNA.TV/index.m3u8
-DEEPTOTV.HD | Bangla | https://i.imgur.com/F62GUqS.png | http://172.21.22.23:8080/7654321/1234567/66
-DBC.NEWS.HD | Bangla | https://i.imgur.com/Qbt6q4z.png | http://11.11.11.11:8282/DBC.NEWS.HD/index.m3u8
-NEWS24 HD | Bangla | https://i.imgur.com/eG33jue.png | http://172.21.22.23:8080/7654321/1234567/68
-BANGLA.TV.HD | Bangla | https://i.imgur.com/DLGjTfI.png | http://172.21.22.23:8080/7654321/1234567/69
-DURONTO TV HD | Bangla | https://i.imgur.com/gXsddRK.png | http://172.21.22.23:8080/7654321/1234567/70
-NAGORIK.TV.HD | Bangla | https://i.imgur.com/aRDvQpl.png | http://172.21.22.23:8080/7654321/1234567/71
-ANANDA TV | Bangla | https://i.imgur.com/jkbo7Qe.png | http://172.21.22.23:8080/7654321/1234567/72
-EKHON TV | Bangla | https://i.imgur.com/tRrDh6z.png | http://172.21.22.23:8080/7654321/1234567/73
-MAASRANGA TV HD | Entertainment | https://i.imgur.com/uVZJMed.png | http://172.21.22.23:8080/7654321/1234567/74
-STAR.JALSHA.HD | Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/4452/1782290464452-h.jpg | http://172.21.22.23:8080/7654321/1234567/75
-ZEE.BANGLA.HD | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG0022T6DC.png?lock=720x540 | http://11.11.11.11:8282/ZEE.BANGLA.HD/index.m3u8
-COLORS.BANGLA.HD | Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8049/1782291598049-h.jpg | http://172.21.22.23:8080/7654321/1234567/77
-SONY ATTH | Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002YP08L.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/78
-SUN.BANGLA.HD | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002Z0506.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/79
-ENTER10.BANGLA | Bangla |  | http://172.21.22.23:8080/7654321/1234567/80
-KHUSHBOO | Entertainment |  | http://172.21.22.23:8080/7654321/1234567/81
-JALSHA.MOVIES.HD | Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1445/1782291521445-h.jpg | http://172.21.22.23:8080/7654321/1234567/82
-ZEE.BANGLA.CINEMA | Movies | https://i.imgur.com/1nPtakc.png | http://100.64.32.2:8080/live/10092025/10092025/39.m3u8
-STAR.PLUS.HD | Entertainment | https://i.imgur.com/11PVpHQ.png | http://172.21.22.23:8080/7654321/1234567/84
-SONY HD | Entertainment |  | http://172.21.22.23:8080/7654321/1234567/85
-ZEE.TV.HD | Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002FYLVC.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/86
-COLORS.HD | Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/108/1782291760108-h.jpg | http://172.21.22.23:8080/7654321/1234567/87
-STAR.BHARAT.HD | Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8704/1782288318704-h.jpg | http://172.21.22.23:8080/7654321/1234567/88
-&TV HD | Entertainment | https://i.imgur.com/bSz7T5j.png | http://172.21.22.23:8080/7654321/1234567/89
-ARY DIGITAL HD | Entertainment | https://i.ibb.co/DqxCNMW/ARY-DIGITAL.png | http://172.21.22.23:8080/7654321/1234567/90
-STAR.GOLD.HD | Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6567/1784547656567-h.jpg | http://172.21.22.23:8080/7654321/1234567/91
-ZEE.CINEMA.HD | Movies | https://dtil.tmsimg.com/assets/GNLZZGG0022HVX3.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/92
-& PICTURE HD | Movies |  | http://172.21.22.23:8080/7654321/1234567/93
-SONY.MAX.HD | Movies | https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/94
-UNITE 8 SPORTS 1 HD | Sports | https://dtil.tmsimg.com/assets/GNLZZGG00352H3S.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/95
-STAR GOLD 2 HD | Movies | https://dtil.tmsimg.com/assets/s158297_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/96
-STAR.GOLD.SEL.HD | Movies | https://dtil.tmsimg.com/assets/s143817_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/97
-T-SPORTS-HD | Sports | https://i.imgur.com/2JzlorD.png | http://172.21.22.23:8080/7654321/1234567/98
-SONY TEN 1 HD | Sports | https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/100
-SONY TEN 2 HD | Sports | https://dtil.tmsimg.com/assets/s157592_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/101
-SONY TEN 3 HD | Sports |  | http://172.21.22.23:8080/7654321/1234567/102
-SONY TEN 5 HD | Sports | https://dtil.tmsimg.com/assets/s157593_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/103
-STAR.SPORTS1.HD | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg | http://172.21.22.23:8080/7654321/1234567/104
-STAR.SPORTS2.HD | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg | http://172.21.22.23:8080/7654321/1234567/105
-STAR SPORTS 2 HD HINDI | Sports |  | http://172.21.22.23:8080/7654321/1234567/106
-STAR SPORTS SL1 HD | Sports |  | http://172.21.22.23:8080/7654321/1234567/107
-STAR SPORTS SL 2 HD | Sports |  | http://172.21.22.23:8080/7654321/1234567/108
-STAR-SPORTS.3 | Sports | https://i.imgur.com/dbp2Mig.png | http://172.21.22.23:8080/7654321/1234567/109
-EUROSPORTS.HD | Sports |  | http://172.21.22.23:8080/7654321/1234567/110
-A.SPORTS.HD | Sports | https://i.imgur.com/EVJuFRs.png | http://172.21.22.23:8080/7654321/1234567/111
-PTV-SPORTS-HD | Sports | https://i.imgur.com/CPm6GHA.png | http://172.21.22.23:8080/7654321/1234567/112
-TNT SPORT 1 HD | Sports | https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true | http://172.21.22.23:8080/7654321/1234567/113
-TNT SPORTS 2 HD | Sports | https://i.imgur.com/E6pLvOV.png | http://172.21.22.23:8080/7654321/1234567/114
-TNT SPORTS 3 HD | Sports | https://i.imgur.com/LFSMbpN.png | http://172.21.22.23:8080/7654321/1234567/115
-TNT SPORTS 4 HD | Sports | https://i.imgur.com/Am70nWY.png | http://172.21.22.23:8080/7654321/1234567/116
-WILLOW CRICKET HD | Sports | https://cricket.willow.tv/nuxt/img/willow_blue_logo.362ed8e.png | http://172.21.22.23:8080/7654321/1234567/117
-STPORTS345 | All Channels |  | http://172.21.22.23:8080/7654321/1234567/118
-SKY SPORTS CRICKET HD | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png | http://172.21.22.23:8080/7654321/1234567/119
-SKY SPORTS GOLF HD | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1322.png | http://172.21.22.23:8080/7654321/1234567/120
-NBC GOLF HD | Entertainment |  | http://172.21.22.23:8080/7654321/1234567/121
-B4U MOVIES | All Channels |  | http://172.21.22.23:8080/7654321/1234567/122
-BEIN SPORTS 1 ENG | Sports | https://i.imgur.com/Vtk2cGI.png | http://172.21.22.23:8080/7654321/1234567/123
-BEIN SPORTS 2 ENG | Sports | https://i.imgur.com/vUJZSvs.png | http://172.21.22.23:8080/7654321/1234567/124
-24 GHANTA | News |  | http://172.21.22.23:8080/7654321/1234567/125
-ABP NEWS | News | https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/126
-GEO.NEWS.HD | News | https://i.imgur.com/Op4EsaB.png | http://172.21.22.23:8080/7654321/1234567/127
-ARY NEWS ASIA | News | https://i.imgur.com/R4KtTbJ.jpg | http://172.21.22.23:8080/7654321/1234567/128
-AL JAZEERA NEWS | News |  | http://172.21.22.23:8080/7654321/1234567/129
-BBC WORLD | News | https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/130
-CNN INTERNATIONAL | Entertainment | https://i.imgur.com/dfxefQw.png | http://172.21.22.23:8080/7654321/1234567/131
-CGTN NEWS | News | https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Estrella_TV_Logo_2020.png/500px-Estrella_TV_Logo_2020.png | http://172.21.22.23:8080/7654321/1234567/132
-DW ENGLISH HD | Entertainment |  | http://172.21.22.23:8080/7654321/1234567/133
-DISCOVERY.HD | Documentary | https://i.imgur.com/bZpe8af.png | http://172.21.22.23:8080/7654321/1234567/134
-NATGEO.HD | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png | http://172.21.22.23:8080/7654321/1234567/135
-NATGEO.WILD.HD | Documentary |  | http://172.21.22.23:8080/7654321/1234567/136
-ANIMAL.PLANET.HD | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png | http://172.21.22.23:8080/7654321/1234567/137
-SONY.BBC.EARTH.HD | Documentary | https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/138
-TRAVELXP.HD | Documentary | https://i.imgur.com/HUWEnc5.png | http://172.21.22.23:8080/7654321/1234567/139
-HISTORY TV HD | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/500px-History_Logo.svg.png | http://172.21.22.23:8080/7654321/1234567/140
-TLC.HD | Documentary | https://i.imgur.com/w7W9vqT.png | http://172.21.22.23:8080/7654321/1234567/141
-CARTOON NETWORK HD | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://172.21.22.23:8080/7654321/1234567/142
-NICK TV HD+ | Kids | https://i.imgur.com/E84jnP8.png | http://172.21.22.23:8080/7654321/1234567/143
-DISNEY INT. HD | Kids | https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg | http://172.21.22.23:8080/7654321/1234567/144
-NICK | Kids | https://i.imgur.com/E84jnP8.png | http://172.21.22.23:8080/7654321/1234567/146
-SONIC | Kids | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6294/1782290926294-h.jpg | http://172.21.22.23:8080/7654321/1234567/147
-POGO | Kids | https://dtil.tmsimg.com/assets/s143663_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/148
-NICK JUNIOR | Kids | https://i.imgur.com/E84jnP8.png | http://172.21.22.23:8080/7654321/1234567/149
-HUNGAMA | Kids |  | http://172.21.22.23:8080/7654321/1234567/150
-DISCOVERY KIDS | Entertainment | https://i.imgur.com/2JPtmZR.png | http://172.21.22.23:8080/7654321/1234567/151
-DISNEY JUNIOR | Kids | https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr.Logo.svg | http://172.21.22.23:8080/7654321/1234567/152
-SONY.PIX.HD | Movies | https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/153
-UNITE 8 SPORTS 2 HD | Sports |  | http://172.21.22.23:8080/7654321/1234567/154
-COLORS INFINITY HD | Entertainment | https://dtil.tmsimg.com/assets/s158150_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/155
-STAR.MOVIES.HD | Movies | https://dtil.tmsimg.com/assets/s143829_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/156
-STAR.MOVIES.SEL.HD | Movies | https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/157
-MN+ HD | Entertainment |  | http://172.21.22.23:8080/7654321/1234567/158
-MOVIES.NOW.HD | Movies | https://dtil.tmsimg.com/assets/s147571_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/159
-COLOR CIMEPLEX HD | All Channels |  | http://172.21.22.23:8080/7654321/1234567/160
-& PRIVE HD | Entertainment |  | http://172.21.22.23:8080/7654321/1234567/161
-ROMEDY.NOW | Movies | https://dtil.tmsimg.com/assets/s143729_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/162
-MNX.HD | Movies | https://dtil.tmsimg.com/assets/s147570_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/163
-SANGEET BANGLA | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG00211H7T.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/164
-9XM | Entertainment | https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/165
-B4U MUSIC | All Channels |  | http://172.21.22.23:8080/7654321/1234567/166
-MTV INDIA HD | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021%28brand_version%29.svg/960px-MTV_2021%28brand_version%29.svg.png | http://172.21.22.23:8080/7654321/1234567/167
-PEACE.TV.BANGLA.HD | Religious | https://i.imgur.com/1ztVXUi.png | http://172.21.22.23:8080/7654321/1234567/168
-SAUDI QURAN | Religious |  | http://172.21.22.23:8080/7654321/1234567/169
-SAUDI SUNNAH | Religious |  | http://172.21.22.23:8080/7654321/1234567/170
-DISNEY CHANNELS | Kids | https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg | http://172.21.22.23:8080/7654321/1234567/171
-CHANNEL 9 HD | Entertainment | https://www.nineforbrands.com.au/wp-content/uploads/2025/06/9_BLUE.png | http://172.21.22.23:8080/7654321/1234567/172
-R.TV BANGLA NEWS | Bangla |  | http://172.21.22.23:8080/7654321/1234567/173
-SONY SAB HD | Entertainment | https://jiotvimages.cdn.jio.com/dare_images/images/channel/70954ffc9bae055e09e48393b47570ea.png | http://172.21.22.23:8080/7654321/1234567/174
-AKASH 8 | All Channels |  | http://172.21.22.23:8080/7654321/1234567/175
-BIJOY.TV.HD | Entertainment | https://i.imgur.com/Faetm0C.png | http://172.21.22.23:8080/7654321/1234567/176
-BTV NEWS HD | News | https://www.btvlive.gov.bd/_next/image?url=https%3A%2F%2Fd38ll44lbmt52p.cloudfront.net%2Fcms%2Fchannel_poster%2F1735648543857_Poster.jpg&w=3840&q=75 | http://172.21.22.23:8080/7654321/1234567/177
-SAMAA TV | Entertainment | https://i.imgur.com/r3U4A1P.png | http://172.21.22.23:8080/7654321/1234567/178
-HUM TV HD | Entertainment | https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png | http://172.21.22.23:8080/7654321/1234567/179
-AAJ TAK | Entertainment | https://i.imgur.com/JYLmXy4.png | http://172.21.22.23:8080/7654321/1234567/180
-NDTV 24x7 | News | https://dtil.tmsimg.com/assets/s154895_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/181
-NDTV INDIA | Entertainment | https://dtil.tmsimg.com/assets/s157588_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/182
-CHANNEL S | Entertainment | https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png | http://172.21.22.23:8080/7654321/1234567/183
-DISCOVERY SCIENCE | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png | http://172.21.22.23:8080/7654321/1234567/184
-ID DISCOVERY | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png | http://172.21.22.23:8080/7654321/1234567/185
-MADANI.TV.HD | Religious | https://i.imgur.com/8aonQ0v.png | http://172.21.22.23:8080/7654321/1234567/186
-GLOBAL TV | Entertainment | https://i.imgur.com/z6srIMD.png | http://172.21.22.23:8080/7654321/1234567/187
-NEXUS TV HD | Entertainment | https://i.imgur.com/XcJZKg4.png | http://172.21.22.23:8080/7654321/1234567/188
-ZEE NEWS | News | https://dtil.tmsimg.com/assets/GNLZZGG0023VWYC.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/189
-GEO SUPER SPORTS | Sports |  | http://100.64.32.2:8080/live/10092025/10092025/76.m3u8
-SKY SPORTS PRIMIER LEAGUE | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1303.png | http://172.21.22.23:8080/7654321/1234567/191
-TEN CRIKET HD | All Channels |  | http://172.21.22.23:8080/7654321/1234567/192
-STAR SPORTS 1 HD HINDI | Sports |  | http://172.21.22.23:8080/7654321/1234567/193
-SANGSAD TV HD | All Channels |  | http://172.21.22.23:8080/7654321/1234567/194
-Green TV Pakistan | Bangla |  | http://172.21.22.23:8080/7654321/1234567/196
-IQRABANGLA | Bangla |  | http://172.21.22.23:8080/7654321/1234567/197
-MUSIC INDIA | Entertainment | http://redforce.live/assets/images/Music%20India1750867544.png | http://redforce.live/player.php?stream=118&name=Music%20India
-BEIN SPORTS HD USA | Sports | https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bein-sports-us.png | http://100.64.32.2:8080/live/10092025/10092025/88.m3u8
-CHANNEL 1 | Bangla |  | http://172.21.22.23:8080/7654321/1234567/201
-COLOR BANGLA CINEMA | Bangla |  | http://172.21.22.23:8080/7654321/1234567/202
-STAR NEWS HD | Bangla |  | http://172.21.22.23:8080/7654321/1234567/203
-SONY YAY | Kids | http://172.19.178.178/tv/img/sonyyay.png | http://172.21.22.23:8080/7654321/1234567/204
-9XM JALWA | Bangla |  | http://172.21.22.23:8080/7654321/1234567/205
-8XM | Bangla |  | http://172.21.22.23:8080/7654321/1234567/206
-JALWA | Bangla |  | http://172.21.22.23:8080/7654321/1234567/207
-ZOOM | Entertainment | http://172.19.178.178/tv/img/zoom.png | http://172.21.22.23:8080/7654321/1234567/208
-RONGEEN TV | Bangla |  | http://172.21.22.23:8080/7654321/1234567/209
-STAR SPORTS HINDI 2 HD | Sports |  | http://100.64.32.2:8080/live/10092025/10092025/69.m3u8
-WILLOW CRICKET 2 HD | Sports |  | http://100.64.32.2:8080/live/10092025/10092025/96.m3u8
-SSC SPORTS 1 HD | Sports |  | http://100.64.32.2:8080/live/10092025/10092025/89.m3u8
-HUNGAMA SUPER SD | Kids |  | http://100.64.32.2:8080/live/10092025/10092025/132.m3u8
-&FLIX HD | Entertainment | https://i.imgur.com/N1d23J3.png | http://11.11.11.11:8282/AND.FLIX.HD/index.m3u8
-MASTIII | Entertainment | https://i.imgur.com/lxgXHx4.png | http://100.64.32.2:8080/live/10092025/10092025/154.m3u8
-AKASH BANGLA | Bangla |  | http://100.64.32.2:8080/live/10092025/10092025/42.m3u8
-T SPORTS FULL HD | Sports | https://i.imgur.com/2JzlorD.png | http://172.21.22.23:8080/7654321/1234567/99
-CARTOON NETWORK SD | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://172.21.22.23:8080/7654321/1234567/145
-COLORS CINEPLEX HD | Movies | http://redforce.live/assets/images/COLORS%20CINEPLEX%20HD1745033519.png | http://11.11.11.11:8282/COLORS.CINEPLEX.HD/index.m3u8
-ZEE CAFE HD | Entertainment | http://redforce.live/assets/images/ZEE%20CAFE%20HD1745040102.png | http://11.11.11.11:8282/ZEE.CAFE.HD/index.m3u8
-COLORS BANGLA CINEMA | Movies | http://172.19.178.178/tv/img/colorsbanglacinema.png | http://11.11.11.11:8282/COLORS.BANGLA.CINEMA/index.m3u8
-AXN HD | Entertainment | http://172.19.178.178/tv/img/axn.png | http://11.11.11.11:8282/AXN.HD/index.m3u8
-LOTUS TV | Entertainment | http://172.19.178.178/tv/img/lotus.png | http://11.11.11.11:8282/Lotus.TV.HD/index.m3u8
-ZING | Entertainment | http://172.19.178.178/tv/img/zing.png | http://11.11.11.11:8282/ZING.MUSIC/index.m3u8
-SONY TEN 4 HD | Sports | http://172.19.178.178/tv/img/sonysportsten4.png | http://11.11.11.11:8282/SONY.SPORTS.4/index.m3u8
-ETV BAL BHARAT | Kids | http://172.19.178.178/tv/img/etvbalbharat.png | http://11.11.11.11:8282/ETV.BAL.BHARAT/index.m3u8
-HBO HITS HD | Movies | https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hbo-hits-us.png | http://100.64.32.2:8080/live/10092025/10092025/149.m3u8
-BET HD | Entertainment | https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bet-us.png | http://100.64.32.2:8080/live/10092025/10092025/147.m3u8
-&XPLOR HD | Movies | http://redforce.live/assets/images/AND%20XPLORE1745043080.png | http://redforce.live/player.php?stream=61&name=AND%20XPLORE
-ZEE ANMOL | Entertainment | http://172.19.178.178/tv/img/zeeanmol.png | http://172.19.178.180/play.php?id=9060703016&name=Zee%20Anmol&ext=.m3u8
-ZEE BOLLYWOOD | Movies | http://172.19.178.178/tv/img/zeebollywood.png | http://172.19.178.180/play.php?id=9151424999&name=Zee%20Bollywood&ext=.m3u8
-HUM MASALA | Entertainment | http://172.19.178.178/tv/img/hummasala.png | http://172.19.178.180/play.php?id=6774383906&name=Hum%20Masala&ext=.m3u8
-HUM SITARAY | Entertainment | http://172.19.178.178/tv/img/humsitaray.png | http://172.19.178.180/play.php?id=7933363512&name=Hum%20Sitaray&ext=.m3u8
-DISCOVERY TURBO | Documentary | http://172.19.178.178/tv/img/discoveryturbo.png | http://172.19.178.180/play.php?id=9848968731&name=Discovery%20Turbo&ext=.m3u8
-ISLAM CHANNEL BANGLA | Religious | http://172.19.178.178/tv/img/islamchannelbangla.png | http://172.19.178.180/play.php?id=4952610274&name=Islam%20Channel%20Bangla&ext=.m3u8
+BTV NATIONAL HD (S1) | Bangla | https://i.imgur.com/5OE2FDt.png | http://172.21.22.23:8080/7654321/1234567/45
+BTV NATIONAL HD (S2) | Bangla | https://i.imgur.com/5OE2FDt.png | http://100.64.32.2:8080/live/10092025/10092025/1.m3u8
+BTV NATIONAL HD (S3) | Bangla | https://i.imgur.com/5OE2FDt.png | http://11.11.11.11:8282/BTV.HD/index.m3u8
+BTV NATIONAL HD (S4) | Bangla | https://i.imgur.com/5OE2FDt.png | http://172.19.178.180/play.php?id=6514190701&name=BTV&ext=.m3u8
+BTV NATIONAL HD (S5) | Bangla | https://i.imgur.com/5OE2FDt.png | http://redforce.live/player.php?stream=109&name=BTV.HD
+ATN.BANGLA.HD (S1) | Bangla | https://i.imgur.com/K1HmMRz.png | http://172.21.22.23:8080/7654321/1234567/46
+ATN.BANGLA.HD (S2) | Bangla | https://i.imgur.com/K1HmMRz.png | http://100.64.32.2:8080/live/10092025/10092025/4.m3u8
+ATN.BANGLA.HD (S3) | Bangla | https://i.imgur.com/K1HmMRz.png | http://11.11.11.11:8282/ATN.BANGLA.HD/index.m3u8
+ATN.BANGLA.HD (S4) | Bangla | https://i.imgur.com/K1HmMRz.png | http://172.19.178.180/play.php?id=6833172631&name=ATN%20Bangla&ext=.m3u8
+ATN.BANGLA.HD (S5) | Bangla | https://i.imgur.com/K1HmMRz.png | http://redforce.live/player.php?stream=80&name=ATN%20BANGLA
+CHANNEL.I.HD (S1) | Bangla | https://i.imgur.com/X0JJlOX.png | http://172.21.22.23:8080/7654321/1234567/48
+CHANNEL.I.HD (S2) | Bangla | https://i.imgur.com/X0JJlOX.png | http://100.64.32.2:8080/live/10092025/10092025/5.m3u8
+CHANNEL.I.HD (S3) | Bangla | https://i.imgur.com/X0JJlOX.png | http://11.11.11.11:8282/CHANNEL.I.HD/index.m3u8
+CHANNEL.I.HD (S4) | Bangla | https://i.imgur.com/X0JJlOX.png | http://172.19.178.180/play.php?id=8189882970&name=Channel%20I&ext=.m3u8
+CHANNEL.I.HD (S5) | Bangla | https://i.imgur.com/X0JJlOX.png | http://redforce.live/player.php?stream=81&name=CHANNEL%20I
+EKUSHEY TV (S1) | Bangla | https://i.imgur.com/lRpkGHj.png | http://172.21.22.23:8080/7654321/1234567/49
+EKUSHEY TV (S2) | Bangla | https://i.imgur.com/lRpkGHj.png | http://100.64.32.2:8080/live/10092025/10092025/6.m3u8
+EKUSHEY TV (S3) | Bangla | https://i.imgur.com/lRpkGHj.png | http://11.11.11.11:8282/ETV.BANGLA.HD/index.m3u8
+NTV.HD (S1) | Bangla | https://i.imgur.com/t59sqk1.png | http://172.21.22.23:8080/7654321/1234567/50
+NTV.HD (S2) | Bangla | https://i.imgur.com/t59sqk1.png | http://100.64.32.2:8080/live/10092025/10092025/7.m3u8
+NTV.HD (S3) | Bangla | https://i.imgur.com/t59sqk1.png | http://11.11.11.11:8282/NTV.HD/index.m3u8
+RTV HD (S1) | Bangla | https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rtvat.png | http://172.21.22.23:8080/7654321/1234567/51
+RTV HD (S2) | Bangla | https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rtvat.png | http://100.64.32.2:8080/live/10092025/10092025/8.m3u8
+BOISHAKHI TV HD (S1) | Bangla | https://i.imgur.com/gxL05Y4.png | http://172.21.22.23:8080/7654321/1234567/52
+BOISHAKHI TV HD (S2) | Bangla | https://i.imgur.com/gxL05Y4.png | http://100.64.32.2:8080/live/10092025/10092025/22.m3u8
+BOISHAKHI TV HD (S3) | Bangla | https://i.imgur.com/gxL05Y4.png | http://11.11.11.11:8282/BOISAKHI.TV.HD/index.m3u8
+BOISHAKHI TV HD (S4) | Bangla | https://i.imgur.com/gxL05Y4.png | http://172.19.178.180/play.php?id=1115846908&name=Boishakhi%20TV&ext=.m3u8
+BANGLA.VISION.HD (S1) | Bangla | https://i.imgur.com/nCWgp38.png | http://172.21.22.23:8080/7654321/1234567/53
+BANGLA.VISION.HD (S2) | Bangla | https://i.imgur.com/nCWgp38.png | http://100.64.32.2:8080/live/10092025/10092025/19.m3u8
+BANGLA.VISION.HD (S3) | Bangla | https://i.imgur.com/nCWgp38.png | http://11.11.11.11:8282/BANGLA.VISION.HD/index.m3u8
+BANGLA.VISION.HD (S4) | Bangla | https://i.imgur.com/nCWgp38.png | http://172.19.178.180/play.php?id=5809502948&name=Bangla%20Vision&ext=.m3u8
+DESH TV (S1) | Bangla | https://i.imgur.com/ItrZok1.png | http://172.21.22.23:8080/7654321/1234567/54
+DESH TV (S2) | Bangla | https://i.imgur.com/ItrZok1.png | http://100.64.32.2:8080/live/10092025/10092025/20.m3u8
+DESH TV (S4) | Bangla | https://i.imgur.com/ItrZok1.png | http://172.19.178.180/play.php?id=4694903759&name=Desh%20TV&ext=.m3u8
+MYTV HD (S1) | Bangla | https://i.imgur.com/475qK5T.png | http://172.21.22.23:8080/7654321/1234567/55
+MYTV HD (S2) | Bangla | https://i.imgur.com/475qK5T.png | http://100.64.32.2:8080/live/10092025/10092025/21.m3u8
+ATN.NEWS.HD (S1) | News | https://i.imgur.com/QenemOL.png | http://172.21.22.23:8080/7654321/1234567/56
+ATN.NEWS.HD (S2) | News | https://i.imgur.com/QenemOL.png | http://100.64.32.2:8080/live/10092025/10092025/9.m3u8
+ATN.NEWS.HD (S3) | News | https://i.imgur.com/QenemOL.png | http://11.11.11.11:8282/ATN.NEWS.HD/index.m3u8
+ATN.NEWS.HD (S4) | News | https://i.imgur.com/QenemOL.png | http://172.19.178.180/play.php?id=7129972994&name=ATN%20News&ext=.m3u8
+ATN.NEWS.HD (S5) | News | https://i.imgur.com/QenemOL.png | http://redforce.live/player.php?stream=95&name=ATN%20NEWS
+MOHONA TV HD (S1) | Bangla | https://i.imgur.com/E6doEWH.png | http://172.21.22.23:8080/7654321/1234567/57
+MOHONA TV HD (S2) | Bangla | https://i.imgur.com/E6doEWH.png | http://100.64.32.2:8080/live/10092025/10092025/27.m3u8
+SOMOY.TV.HD (S1) | Bangla |  | http://172.21.22.23:8080/7654321/1234567/58
+SOMOY.TV.HD (S2) | Bangla |  | http://100.64.32.2:8080/live/10092025/10092025/10.m3u8
+SOMOY.TV.HD (S3) | Bangla |  | http://11.11.11.11:8282/SOMOY.TV.HD/index.m3u8
+SOMOY.TV.HD (S4) | Bangla |  | http://172.19.178.180/play.php?id=9267368686&name=Somoy%20TV&ext=.m3u8
+SOMOY.TV.HD (S5) | Bangla |  | http://redforce.live/player.php?stream=79&name=SOMOY%20TV
+INDEPENDENT.TV (S1) | Bangla | https://i.imgur.com/POXFhGN.png | http://172.21.22.23:8080/7654321/1234567/59
+INDEPENDENT.TV (S2) | Bangla | https://i.imgur.com/POXFhGN.png | http://100.64.32.2:8080/live/10092025/10092025/12.m3u8
+INDEPENDENT.TV (S3) | Bangla | https://i.imgur.com/POXFhGN.png | http://11.11.11.11:8282/INDEPENDENT.TV/index.m3u8
+INDEPENDENT.TV (S4) | Bangla | https://i.imgur.com/POXFhGN.png | http://172.19.178.180/play.php?id=1773608890&name=Independent&ext=.m3u8
+INDEPENDENT.TV (S5) | Bangla | https://i.imgur.com/POXFhGN.png | http://redforce.live/player.php?stream=77&name=INDEPENDENT%20TV
+CHANNEL.24.HD (S1) | Bangla | https://i.imgur.com/4JLkaF7.png | http://172.21.22.23:8080/7654321/1234567/60
+CHANNEL.24.HD (S2) | Bangla | https://i.imgur.com/4JLkaF7.png | http://100.64.32.2:8080/live/10092025/10092025/13.m3u8
+CHANNEL.24.HD (S3) | Bangla | https://i.imgur.com/4JLkaF7.png | http://11.11.11.11:8282/CHANNEL.24.HD/index.m3u8
+CHANNEL.24.HD (S4) | Bangla | https://i.imgur.com/4JLkaF7.png | http://172.19.178.180/play.php?id=9329637908&name=Channel%2024&ext=.m3u8
+CHANNEL.24.HD (S5) | Bangla | https://i.imgur.com/4JLkaF7.png | http://redforce.live/player.php?stream=82&name=CHANNEL%2024
+GAZI.TV.HD (S1) | Bangla | https://i.imgur.com/2Lzhiq6.png | http://172.21.22.23:8080/7654321/1234567/61
+GAZI.TV.HD (S2) | Bangla | https://i.imgur.com/2Lzhiq6.png | http://100.64.32.2:8080/live/10092025/10092025/23.m3u8
+GAZI.TV.HD (S3) | Bangla | https://i.imgur.com/2Lzhiq6.png | http://11.11.11.11:8282/GAZI.TV.HD/index.m3u8
+GAZI.TV.HD (S5) | Bangla | https://i.imgur.com/2Lzhiq6.png | http://redforce.live/player.php?stream=56&name=GTV
+EKATTOR.TV.HD (S1) | Bangla | https://i.imgur.com/zoLwwUK.png | http://172.21.22.23:8080/7654321/1234567/62
+EKATTOR.TV.HD (S2) | Bangla | https://i.imgur.com/zoLwwUK.png | http://100.64.32.2:8080/live/10092025/10092025/16.m3u8
+EKATTOR.TV.HD (S3) | Bangla | https://i.imgur.com/zoLwwUK.png | http://11.11.11.11:8282/EKATTOR.TV.HD/index.m3u8
+EKATTOR.TV.HD (S4) | Bangla | https://i.imgur.com/zoLwwUK.png | http://172.19.178.180/play.php?id=2517623121&name=71&ext=.m3u8
+EKATTOR.TV.HD (S5) | Bangla | https://i.imgur.com/zoLwwUK.png | http://redforce.live/player.php?stream=114&name=Ekattor%20Tv
+ASIAN TV HD (S1) | Bangla | https://i.imgur.com/k2adSjA.png | http://172.21.22.23:8080/7654321/1234567/63
+ASIAN TV HD (S2) | Bangla | https://i.imgur.com/k2adSjA.png | http://100.64.32.2:8080/live/10092025/10092025/24.m3u8
+ASIAN TV HD (S4) | Bangla | https://i.imgur.com/k2adSjA.png | http://172.19.178.180/play.php?id=9374237668&name=Asian&ext=.m3u8
+ASIAN TV HD (S5) | Bangla | https://i.imgur.com/k2adSjA.png | http://redforce.live/player.php?stream=122&name=Asiah%20Tv
+SATV HD (S1) | Bangla | https://i.imgur.com/tL9kxxB.png | http://172.21.22.23:8080/7654321/1234567/64
+SATV HD (S2) | Bangla | https://i.imgur.com/tL9kxxB.png | http://100.64.32.2:8080/live/10092025/10092025/18.m3u8
+JAMUNA.TV (S1) | Bangla | https://www.jamuna.tv/uploads/settings/jtv-logo-whitelogo-1-1754573204.png | http://172.21.22.23:8080/7654321/1234567/65
+JAMUNA.TV (S2) | Bangla | https://www.jamuna.tv/uploads/settings/jtv-logo-whitelogo-1-1754573204.png | http://100.64.32.2:8080/live/10092025/10092025/11.m3u8
+JAMUNA.TV (S3) | Bangla | https://www.jamuna.tv/uploads/settings/jtv-logo-whitelogo-1-1754573204.png | http://11.11.11.11:8282/JAMUNA.TV/index.m3u8
+JAMUNA.TV (S4) | Bangla | https://www.jamuna.tv/uploads/settings/jtv-logo-whitelogo-1-1754573204.png | http://172.19.178.180/play.php?id=7125722056&name=Jamuna%20TV&ext=.m3u8
+JAMUNA.TV (S5) | Bangla | https://www.jamuna.tv/uploads/settings/jtv-logo-whitelogo-1-1754573204.png | http://redforce.live/player.php?stream=76&name=JAMUNA%20TV
+DEEPTOTV.HD (S1) | Bangla | https://i.imgur.com/F62GUqS.png | http://172.21.22.23:8080/7654321/1234567/66
+DEEPTOTV.HD (S2) | Bangla | https://i.imgur.com/F62GUqS.png | http://100.64.32.2:8080/live/10092025/10092025/25.m3u8
+DEEPTOTV.HD (S3) | Bangla | https://i.imgur.com/F62GUqS.png | http://11.11.11.11:8282/DEEPTOTV.HD/index.m3u8
+DEEPTOTV.HD (S4) | Bangla | https://i.imgur.com/F62GUqS.png | http://172.19.178.180/play.php?id=6628112210&name=Deepto&ext=.m3u8
+DBC.NEWS.HD (S1) | Bangla | https://i.imgur.com/Qbt6q4z.png | http://172.21.22.23:8080/7654321/1234567/67
+DBC.NEWS.HD (S2) | Bangla | https://i.imgur.com/Qbt6q4z.png | http://100.64.32.2:8080/live/10092025/10092025/14.m3u8
+DBC.NEWS.HD (S3) | Bangla | https://i.imgur.com/Qbt6q4z.png | http://11.11.11.11:8282/DBC.NEWS.HD/index.m3u8
+DBC.NEWS.HD (S4) | Bangla | https://i.imgur.com/Qbt6q4z.png | http://172.19.178.180/play.php?id=8082008732&name=DBC&ext=.m3u8
+DBC.NEWS.HD (S5) | Bangla | https://i.imgur.com/Qbt6q4z.png | http://redforce.live/player.php?stream=113&name=DBC%20NEWS
+NEWS24 HD (S1) | Bangla | https://i.imgur.com/eG33jue.png | http://172.21.22.23:8080/7654321/1234567/68
+NEWS24 HD (S2) | Bangla | https://i.imgur.com/eG33jue.png | http://100.64.32.2:8080/live/10092025/10092025/15.m3u8
+NEWS24 HD (S4) | Bangla | https://i.imgur.com/eG33jue.png | http://172.19.178.180/play.php?id=6312454283&name=News%2024&ext=.m3u8
+NEWS24 HD (S5) | Bangla | https://i.imgur.com/eG33jue.png | http://redforce.live/player.php?stream=116&name=NEWS.24.HD
+BANGLA.TV.HD (S1) | Bangla | https://i.imgur.com/DLGjTfI.png | http://172.21.22.23:8080/7654321/1234567/69
+BANGLA.TV.HD (S2) | Bangla | https://i.imgur.com/DLGjTfI.png | http://100.64.32.2:8080/live/10092025/10092025/28.m3u8
+BANGLA.TV.HD (S3) | Bangla | https://i.imgur.com/DLGjTfI.png | http://11.11.11.11:8282/BANGLA.TV.HD/index.m3u8
+BANGLA.TV.HD (S4) | Bangla | https://i.imgur.com/DLGjTfI.png | http://172.19.178.180/play.php?id=7921091436&name=Bangla%20TV&ext=.m3u8
+DURONTO TV HD (S1) | Bangla | https://i.imgur.com/gXsddRK.png | http://172.21.22.23:8080/7654321/1234567/70
+DURONTO TV HD (S2) | Bangla | https://i.imgur.com/gXsddRK.png | http://100.64.32.2:8080/live/10092025/10092025/30.m3u8
+DURONTO TV HD (S3) | Bangla | https://i.imgur.com/gXsddRK.png | http://11.11.11.11:8282/DURANTA.TV.HD/index.m3u8
+DURONTO TV HD (S4) | Bangla | https://i.imgur.com/gXsddRK.png | http://172.19.178.180/play.php?id=7637878808&name=Duronto&ext=.m3u8
+DURONTO TV HD (S5) | Bangla | https://i.imgur.com/gXsddRK.png | http://redforce.live/player.php?stream=68&name=DURANTA%20TV
+NAGORIK.TV.HD (S1) | Bangla | https://i.imgur.com/aRDvQpl.png | http://172.21.22.23:8080/7654321/1234567/71
+NAGORIK.TV.HD (S2) | Bangla | https://i.imgur.com/aRDvQpl.png | http://100.64.32.2:8080/live/10092025/10092025/29.m3u8
+NAGORIK.TV.HD (S3) | Bangla | https://i.imgur.com/aRDvQpl.png | http://11.11.11.11:8282/NAGORIK.TV.HD/index.m3u8
+NAGORIK.TV.HD (S5) | Bangla | https://i.imgur.com/aRDvQpl.png | http://redforce.live/player.php?stream=54&name=NAGORIK
+ANANDA TV (S1) | Bangla | https://i.imgur.com/jkbo7Qe.png | http://172.21.22.23:8080/7654321/1234567/72
+ANANDA TV (S2) | Bangla | https://i.imgur.com/jkbo7Qe.png | http://100.64.32.2:8080/live/10092025/10092025/31.m3u8
+ANANDA TV (S4) | Bangla | https://i.imgur.com/jkbo7Qe.png | http://172.19.178.180/play.php?id=9577214105&name=Ananda%20TV&ext=.m3u8
+EKHON TV (S1) | Bangla | https://i.imgur.com/tRrDh6z.png | http://172.21.22.23:8080/7654321/1234567/73
+EKHON TV (S2) | Bangla | https://i.imgur.com/tRrDh6z.png | http://100.64.32.2:8080/live/10092025/10092025/17.m3u8
+EKHON TV (S3) | Bangla | https://i.imgur.com/tRrDh6z.png | http://11.11.11.11:8282/EAKHON.TV.HD/index.m3u8
+EKHON TV (S4) | Bangla | https://i.imgur.com/tRrDh6z.png | http://172.19.178.180/play.php?id=8438671991&name=Ekhon&ext=.m3u8
+MAASRANGA TV HD (S1) | Entertainment | https://i.imgur.com/uVZJMed.png | http://172.21.22.23:8080/7654321/1234567/74
+MAASRANGA TV HD (S2) | Entertainment | https://i.imgur.com/uVZJMed.png | http://100.64.32.2:8080/live/10092025/10092025/26.m3u8
+MAASRANGA TV HD (S3) | Entertainment | https://i.imgur.com/uVZJMed.png | http://11.11.11.11:8282/MASRANGA.TV.HD/index.m3u8
+MAASRANGA TV HD (S5) | Entertainment | https://i.imgur.com/uVZJMed.png | http://redforce.live/player.php?stream=78&name=MAASRANGA%20HD
+STAR.JALSHA.HD (S1) | Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/4452/1782290464452-h.jpg | http://172.21.22.23:8080/7654321/1234567/75
+STAR.JALSHA.HD (S2) | Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/4452/1782290464452-h.jpg | http://100.64.32.2:8080/live/10092025/10092025/33.m3u8
+STAR.JALSHA.HD (S3) | Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/4452/1782290464452-h.jpg | http://11.11.11.11:8282/STAR.JALSHA.HD/index.m3u8
+STAR.JALSHA.HD (S4) | Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/4452/1782290464452-h.jpg | http://172.19.178.180/play.php?id=2845849865&name=Star%20Jalsha&ext=.m3u8
+STAR.JALSHA.HD (S5) | Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/4452/1782290464452-h.jpg | http://redforce.live/player.php?stream=18&name=STAR%20JALSHA%20HD
+ZEE.BANGLA.HD (S1) | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG0022T6DC.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/76
+ZEE.BANGLA.HD (S2) | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG0022T6DC.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/34.m3u8
+ZEE.BANGLA.HD (S3) | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG0022T6DC.png?lock=720x540 | http://11.11.11.11:8282/ZEE.BANGLA.HD/index.m3u8
+ZEE.BANGLA.HD (S4) | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG0022T6DC.png?lock=720x540 | http://172.19.178.180/play.php?id=8159598097&name=Zee%20Bangla&ext=.m3u8
+ZEE.BANGLA.HD (S5) | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG0022T6DC.png?lock=720x540 | http://redforce.live/player.php?stream=14&name=ZEE%20BANGLA%20HD
+COLORS.BANGLA.HD (S1) | Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8049/1782291598049-h.jpg | http://172.21.22.23:8080/7654321/1234567/77
+COLORS.BANGLA.HD (S2) | Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8049/1782291598049-h.jpg | http://100.64.32.2:8080/live/10092025/10092025/35.m3u8
+COLORS.BANGLA.HD (S3) | Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8049/1782291598049-h.jpg | http://11.11.11.11:8282/COLORS.BANGLA.HD/index.m3u8
+COLORS.BANGLA.HD (S4) | Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8049/1782291598049-h.jpg | http://172.19.178.180/play.php?id=2624520336&name=Colors%20Bangla&ext=.m3u8
+COLORS.BANGLA.HD (S5) | Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8049/1782291598049-h.jpg | http://redforce.live/player.php?stream=12&name=COLORS%20BANGLA%20HD
+SONY ATTH (S1) | Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002YP08L.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/78
+SONY ATTH (S2) | Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002YP08L.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/38.m3u8
+SONY ATTH (S3) | Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002YP08L.png?lock=720x540 | http://11.11.11.11:8282/SONY.AAT/index.m3u8
+SONY ATTH (S4) | Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002YP08L.png?lock=720x540 | http://172.19.178.180/play.php?id=2404302961&name=Sony%20Aath&ext=.m3u8
+SONY ATTH (S5) | Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002YP08L.png?lock=720x540 | http://redforce.live/player.php?stream=44&name=SONY%20AAT
+SUN.BANGLA.HD (S1) | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002Z0506.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/79
+SUN.BANGLA.HD (S2) | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002Z0506.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/36.m3u8
+SUN.BANGLA.HD (S3) | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002Z0506.png?lock=720x540 | http://11.11.11.11:8282/SUN.BANGLA.HD/index.m3u8
+SUN.BANGLA.HD (S4) | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002Z0506.png?lock=720x540 | http://172.19.178.180/play.php?id=2015186956&name=Sun%20Bangla&ext=.m3u8
+SUN.BANGLA.HD (S5) | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002Z0506.png?lock=720x540 | http://redforce.live/player.php?stream=17&name=SUN%20BANGLA%20HD
+ENTER10.BANGLA (S1) | Bangla |  | http://172.21.22.23:8080/7654321/1234567/80
+ENTER10.BANGLA (S2) | Bangla |  | http://100.64.32.2:8080/live/10092025/10092025/40.m3u8
+ENTER10.BANGLA (S3) | Bangla |  | http://11.11.11.11:8282/ENTER10.BANGLA/index.m3u8
+ENTER10.BANGLA (S4) | Bangla |  | http://172.19.178.180/play.php?id=2970398058&name=Enterr10%20Bangla&ext=.m3u8
+ENTER10.BANGLA (S5) | Bangla |  | http://redforce.live/player.php?stream=84&name=ENTERR%2010
+KHUSHBOO (S1) | Entertainment |  | http://172.21.22.23:8080/7654321/1234567/81
+KHUSHBOO (S2) | Entertainment |  | http://100.64.32.2:8080/live/10092025/10092025/41.m3u8
+JALSHA.MOVIES.HD (S1) | Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1445/1782291521445-h.jpg | http://172.21.22.23:8080/7654321/1234567/82
+JALSHA.MOVIES.HD (S2) | Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1445/1782291521445-h.jpg | http://100.64.32.2:8080/live/10092025/10092025/37.m3u8
+JALSHA.MOVIES.HD (S3) | Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1445/1782291521445-h.jpg | http://11.11.11.11:8282/JALSHA.MOVIES.HD/index.m3u8
+JALSHA.MOVIES.HD (S4) | Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1445/1782291521445-h.jpg | http://172.19.178.180/play.php?id=2903270120&name=Jalsha%20Movies&ext=.m3u8
+JALSHA.MOVIES.HD (S5) | Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1445/1782291521445-h.jpg | http://redforce.live/player.php?stream=19&name=JALSHA%20MOVIES%20HD
+ZEE.BANGLA.CINEMA (S1) | Movies | https://i.imgur.com/1nPtakc.png | http://172.21.22.23:8080/7654321/1234567/83
+ZEE.BANGLA.CINEMA (S2) | Movies | https://i.imgur.com/1nPtakc.png | http://100.64.32.2:8080/live/10092025/10092025/39.m3u8
+ZEE.BANGLA.CINEMA (S3) | Movies | https://i.imgur.com/1nPtakc.png | http://11.11.11.11:8282/ZEE.BANGLA.CINEMA/index.m3u8
+ZEE.BANGLA.CINEMA (S4) | Movies | https://i.imgur.com/1nPtakc.png | http://172.19.178.180/play.php?id=9228664531&name=Zee%20Bangla%20Cinema&ext=.m3u8
+ZEE.BANGLA.CINEMA (S5) | Movies | https://i.imgur.com/1nPtakc.png | http://redforce.live/player.php?stream=43&name=ZEE%20BANGLA%20CINEMA
+STAR.PLUS.HD (S1) | Entertainment | https://i.imgur.com/11PVpHQ.png | http://172.21.22.23:8080/7654321/1234567/84
+STAR.PLUS.HD (S2) | Entertainment | https://i.imgur.com/11PVpHQ.png | http://100.64.32.2:8080/live/10092025/10092025/43.m3u8
+STAR.PLUS.HD (S3) | Entertainment | https://i.imgur.com/11PVpHQ.png | http://11.11.11.11:8282/STAR.PLUS.HD/index.m3u8
+STAR.PLUS.HD (S4) | Entertainment | https://i.imgur.com/11PVpHQ.png | http://172.19.178.180/play.php?id=7859238232&name=Star%20Plus&ext=.m3u8
+STAR.PLUS.HD (S5) | Entertainment | https://i.imgur.com/11PVpHQ.png | http://redforce.live/player.php?stream=24&name=STAR%20PLUS%20HD
+SONY HD (S1) | Entertainment |  | http://172.21.22.23:8080/7654321/1234567/85
+SONY HD (S2) | Entertainment |  | http://100.64.32.2:8080/live/10092025/10092025/44.m3u8
+SONY HD (S3) | Entertainment |  | http://11.11.11.11:8282/SONY.ENT.HD/index.m3u8
+SONY HD (S4) | Entertainment |  | http://172.19.178.180/play.php?id=1294329979&name=Sony%20Entertainment%20Television&ext=.m3u8
+SONY HD (S5) | Entertainment |  | http://redforce.live/player.php?stream=11&name=SONY%20ENT%20HD
+ZEE.TV.HD (S1) | Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002FYLVC.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/86
+ZEE.TV.HD (S2) | Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002FYLVC.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/45.m3u8
+ZEE.TV.HD (S3) | Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002FYLVC.png?lock=720x540 | http://11.11.11.11:8282/ZEE.TV.HD/index.m3u8
+ZEE.TV.HD (S4) | Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002FYLVC.png?lock=720x540 | http://172.19.178.180/play.php?id=6486181688&name=Zee%20TV&ext=.m3u8
+ZEE.TV.HD (S5) | Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002FYLVC.png?lock=720x540 | http://redforce.live/player.php?stream=7&name=ZEE%20TV%20HD
+COLORS.HD (S1) | Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/108/1782291760108-h.jpg | http://172.21.22.23:8080/7654321/1234567/87
+COLORS.HD (S2) | Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/108/1782291760108-h.jpg | http://100.64.32.2:8080/live/10092025/10092025/46.m3u8
+COLORS.HD (S3) | Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/108/1782291760108-h.jpg | http://11.11.11.11:8282/COLORS.HD/index.m3u8
+COLORS.HD (S4) | Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/108/1782291760108-h.jpg | http://172.19.178.180/play.php?id=6306529645&name=Colors&ext=.m3u8
+COLORS.HD (S5) | Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/108/1782291760108-h.jpg | http://redforce.live/player.php?stream=4&name=COLORS%20HD
+STAR.BHARAT.HD (S1) | Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8704/1782288318704-h.jpg | http://172.21.22.23:8080/7654321/1234567/88
+STAR.BHARAT.HD (S2) | Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8704/1782288318704-h.jpg | http://100.64.32.2:8080/live/10092025/10092025/49.m3u8
+STAR.BHARAT.HD (S3) | Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8704/1782288318704-h.jpg | http://11.11.11.11:8282/STAR.BHARAT.HD/index.m3u8
+STAR.BHARAT.HD (S4) | Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8704/1782288318704-h.jpg | http://172.19.178.180/play.php?id=5859387591&name=Star%20Bharat&ext=.m3u8
+STAR.BHARAT.HD (S5) | Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8704/1782288318704-h.jpg | http://redforce.live/player.php?stream=100&name=STAR%20BHARAT%20HD
+&TV HD (S1) | Entertainment | https://i.imgur.com/bSz7T5j.png | http://172.21.22.23:8080/7654321/1234567/89
+&TV HD (S2) | Entertainment | https://i.imgur.com/bSz7T5j.png | http://100.64.32.2:8080/live/10092025/10092025/50.m3u8
+&TV HD (S4) | Entertainment | https://i.imgur.com/bSz7T5j.png | http://172.19.178.180/play.php?id=5744143832&name=%26%20TV&ext=.m3u8
+ARY DIGITAL HD (S1) | Entertainment | https://i.ibb.co/DqxCNMW/ARY-DIGITAL.png | http://172.21.22.23:8080/7654321/1234567/90
+ARY DIGITAL HD (S2) | Entertainment | https://i.ibb.co/DqxCNMW/ARY-DIGITAL.png | http://100.64.32.2:8080/live/10092025/10092025/51.m3u8
+STAR.GOLD.HD (S1) | Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6567/1784547656567-h.jpg | http://172.21.22.23:8080/7654321/1234567/91
+STAR.GOLD.HD (S2) | Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6567/1784547656567-h.jpg | http://100.64.32.2:8080/live/10092025/10092025/53.m3u8
+STAR.GOLD.HD (S3) | Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6567/1784547656567-h.jpg | http://11.11.11.11:8282/STAR.GOLD.HD/index.m3u8
+STAR.GOLD.HD (S4) | Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6567/1784547656567-h.jpg | http://172.19.178.180/play.php?id=2330767843&name=Star%20Gold&ext=.m3u8
+STAR.GOLD.HD (S5) | Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6567/1784547656567-h.jpg | http://redforce.live/player.php?stream=20&name=STAR%20GOLD%20HD
+ZEE.CINEMA.HD (S1) | Movies | https://dtil.tmsimg.com/assets/GNLZZGG0022HVX3.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/92
+ZEE.CINEMA.HD (S2) | Movies | https://dtil.tmsimg.com/assets/GNLZZGG0022HVX3.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/55.m3u8
+ZEE.CINEMA.HD (S3) | Movies | https://dtil.tmsimg.com/assets/GNLZZGG0022HVX3.png?lock=720x540 | http://11.11.11.11:8282/ZEE.CINEMA.HD/index.m3u8
+ZEE.CINEMA.HD (S4) | Movies | https://dtil.tmsimg.com/assets/GNLZZGG0022HVX3.png?lock=720x540 | http://172.19.178.180/play.php?id=5691560684&name=Zee%20Cinema%20HD&ext=.m3u8
+ZEE.CINEMA.HD (S5) | Movies | https://dtil.tmsimg.com/assets/GNLZZGG0022HVX3.png?lock=720x540 | http://redforce.live/player.php?stream=13&name=ZEE%20CINEMA%20HD
+& PICTURE HD (S1) | Movies |  | http://172.21.22.23:8080/7654321/1234567/93
+& PICTURE HD (S2) | Movies |  | http://100.64.32.2:8080/live/10092025/10092025/56.m3u8
+& PICTURE HD (S3) | Movies |  | http://11.11.11.11:8282/ANT.PICTURS.HD/index.m3u8
+& PICTURE HD (S5) | Movies |  | http://redforce.live/player.php?stream=5&name=AND%20PICTURS%20HD
+SONY.MAX.HD (S1) | Movies | https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/94
+SONY.MAX.HD (S2) | Movies | https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/57.m3u8
+SONY.MAX.HD (S3) | Movies | https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540 | http://11.11.11.11:8282/SONY.MAX.HD/index.m3u8
+SONY.MAX.HD (S5) | Movies | https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540 | http://redforce.live/player.php?stream=21&name=SONY%20MAX%20HD
+UNITE 8 SPORTS 1 HD (S1) | Sports | https://dtil.tmsimg.com/assets/GNLZZGG00352H3S.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/95
+UNITE 8 SPORTS 1 HD (S2) | Sports | https://dtil.tmsimg.com/assets/GNLZZGG00352H3S.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/138.m3u8
+UNITE 8 SPORTS 1 HD (S4) | Sports | https://dtil.tmsimg.com/assets/GNLZZGG00352H3S.png?lock=720x540 | http://172.19.178.180/play.php?id=1979027117&name=Unite8%20Sports%201&ext=.m3u8
+STAR GOLD 2 HD (S1) | Movies | https://dtil.tmsimg.com/assets/s158297_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/96
+STAR GOLD 2 HD (S2) | Movies | https://dtil.tmsimg.com/assets/s158297_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/59.m3u8
+STAR GOLD 2 HD (S3) | Movies | https://dtil.tmsimg.com/assets/s158297_ld_h15_aa.png?lock=720x540 | http://11.11.11.11:8282/STAR.GOLD.2HD/index.m3u8
+STAR GOLD 2 HD (S4) | Movies | https://dtil.tmsimg.com/assets/s158297_ld_h15_aa.png?lock=720x540 | http://172.19.178.180/play.php?id=8028541972&name=Star%20Gold%202&ext=.m3u8
+STAR GOLD 2 HD (S5) | Movies | https://dtil.tmsimg.com/assets/s158297_ld_h15_aa.png?lock=720x540 | http://redforce.live/player.php?stream=69&name=STAR%20GOLD%202%20HD
+STAR.GOLD.SEL.HD (S1) | Movies | https://dtil.tmsimg.com/assets/s143817_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/97
+STAR.GOLD.SEL.HD (S2) | Movies | https://dtil.tmsimg.com/assets/s143817_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/60.m3u8
+STAR.GOLD.SEL.HD (S3) | Movies | https://dtil.tmsimg.com/assets/s143817_ld_h15_aa.png?lock=720x540 | http://11.11.11.11:8282/STAR.GOLD.SEL.HD/index.m3u8
+STAR.GOLD.SEL.HD (S4) | Movies | https://dtil.tmsimg.com/assets/s143817_ld_h15_aa.png?lock=720x540 | http://172.19.178.180/play.php?id=5002577260&name=Star%20Gold%20Select&ext=.m3u8
+STAR.GOLD.SEL.HD (S5) | Movies | https://dtil.tmsimg.com/assets/s143817_ld_h15_aa.png?lock=720x540 | http://redforce.live/player.php?stream=71&name=STAR%20GOLD%20SELECT%20HD
+T-SPORTS-HD (S1) | Sports | https://i.imgur.com/2JzlorD.png | http://172.21.22.23:8080/7654321/1234567/98
+T-SPORTS-HD (S2) | Sports | https://i.imgur.com/2JzlorD.png | http://100.64.32.2:8080/live/10092025/10092025/61.m3u8
+T-SPORTS-HD (S3) | Sports | https://i.imgur.com/2JzlorD.png | http://11.11.11.11:8282/T-SPORTS-HD/index.m3u8
+T-SPORTS-HD (S4) | Sports | https://i.imgur.com/2JzlorD.png | http://172.19.178.180/play.php?id=8525302827&name=T%20Sports&ext=.m3u8
+T-SPORTS-HD (S5) | Sports | https://i.imgur.com/2JzlorD.png | http://redforce.live/player.php?stream=1&name=T%20SPORTS
+SONY TEN 1 HD (S1) | Sports | https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/100
+SONY TEN 1 HD (S2) | Sports | https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/63.m3u8
+SONY TEN 1 HD (S3) | Sports | https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540 | http://11.11.11.11:8282/SONY.SPORTS.1HD/index.m3u8
+SONY TEN 1 HD (S4) | Sports | https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540 | http://172.19.178.180/play.php?id=2490081965&name=Sony%20Sports%20Ten%201&ext=.m3u8
+SONY TEN 1 HD (S5) | Sports | https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540 | http://redforce.live/player.php?stream=74&name=SONY%20SPORTS%201%20HD
+SONY TEN 2 HD (S1) | Sports | https://dtil.tmsimg.com/assets/s157592_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/101
+SONY TEN 2 HD (S2) | Sports | https://dtil.tmsimg.com/assets/s157592_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/64.m3u8
+SONY TEN 2 HD (S3) | Sports | https://dtil.tmsimg.com/assets/s157592_ld_h15_aa.png?lock=720x540 | http://11.11.11.11:8282/SONY.SPORTS2.HD/index.m3u8
+SONY TEN 2 HD (S4) | Sports | https://dtil.tmsimg.com/assets/s157592_ld_h15_aa.png?lock=720x540 | http://172.19.178.180/play.php?id=9792379878&name=Sony%20Sports%20Ten%202&ext=.m3u8
+SONY TEN 2 HD (S5) | Sports | https://dtil.tmsimg.com/assets/s157592_ld_h15_aa.png?lock=720x540 | http://redforce.live/player.php?stream=29&name=SONY%20SPORTS%202%20HD
+SONY TEN 3 HD (S1) | Sports |  | http://172.21.22.23:8080/7654321/1234567/102
+SONY TEN 3 HD (S2) | Sports |  | http://100.64.32.2:8080/live/10092025/10092025/65.m3u8
+SONY TEN 3 HD (S3) | Sports |  | http://11.11.11.11:8282/SONY.SPORTS.3/index.m3u8
+SONY TEN 3 HD (S4) | Sports |  | http://172.19.178.180/play.php?id=7611191975&name=Sony%20Sports%20Ten%203&ext=.m3u8
+SONY TEN 3 HD (S5) | Sports |  | http://redforce.live/player.php?stream=30&name=SONY%20SPORTS%203
+SONY TEN 5 HD (S1) | Sports | https://dtil.tmsimg.com/assets/s157593_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/103
+SONY TEN 5 HD (S2) | Sports | https://dtil.tmsimg.com/assets/s157593_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/66.m3u8
+SONY TEN 5 HD (S3) | Sports | https://dtil.tmsimg.com/assets/s157593_ld_h15_aa.png?lock=720x540 | http://11.11.11.11:8282/SONY-SPORTS.5HD/index.m3u8
+SONY TEN 5 HD (S4) | Sports | https://dtil.tmsimg.com/assets/s157593_ld_h15_aa.png?lock=720x540 | http://172.19.178.180/play.php?id=4863335845&name=Sony%20Sports%20Ten%205&ext=.m3u8
+SONY TEN 5 HD (S5) | Sports | https://dtil.tmsimg.com/assets/s157593_ld_h15_aa.png?lock=720x540 | http://redforce.live/player.php?stream=101&name=SONY%20SPORTS%205%20HD
+STAR.SPORTS1.HD (S1) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg | http://172.21.22.23:8080/7654321/1234567/104
+STAR.SPORTS1.HD (S2) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg | http://100.64.32.2:8080/live/10092025/10092025/67.m3u8
+STAR.SPORTS1.HD (S3) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg | http://11.11.11.11:8282/STAR.SPORTS1.HD/index.m3u8
+STAR.SPORTS1.HD (S4) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg | http://172.19.178.180/play.php?id=8951257437&name=Star%20Sports%201&ext=.m3u8
+STAR.SPORTS1.HD (S5) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg | http://redforce.live/player.php?stream=2&name=STAR%20SPORTS%201%20HD
+STAR.SPORTS2.HD (S1) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg | http://172.21.22.23:8080/7654321/1234567/105
+STAR.SPORTS2.HD (S2) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg | http://100.64.32.2:8080/live/10092025/10092025/68.m3u8
+STAR.SPORTS2.HD (S3) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg | http://11.11.11.11:8282/STAR.SPORTS2.HD/index.m3u8
+STAR.SPORTS2.HD (S4) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg | http://172.19.178.180/play.php?id=6102064633&name=Star%20Sports%202&ext=.m3u8
+STAR.SPORTS2.HD (S5) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg | http://redforce.live/player.php?stream=3&name=STAR%20SPORTS%202%20HD
+STAR SPORTS 2 HD HINDI (S1) | Sports |  | http://172.21.22.23:8080/7654321/1234567/106
+STAR SPORTS SL1 HD (S1) | Sports |  | http://172.21.22.23:8080/7654321/1234567/107
+STAR SPORTS SL1 HD (S2) | Sports |  | http://100.64.32.2:8080/live/10092025/10092025/70.m3u8
+STAR SPORTS SL1 HD (S3) | Sports |  | http://11.11.11.11:8282/STAR.SPORTS-SEL1.HD/index.m3u8
+STAR SPORTS SL1 HD (S4) | Sports |  | http://172.19.178.180/play.php?id=4691687277&name=Star%20Sports%20Select%201&ext=.m3u8
+STAR SPORTS SL1 HD (S5) | Sports |  | http://redforce.live/player.php?stream=28&name=STAR%20SELECT%201%20HD
+STAR SPORTS SL 2 HD (S1) | Sports |  | http://172.21.22.23:8080/7654321/1234567/108
+STAR SPORTS SL 2 HD (S2) | Sports |  | http://100.64.32.2:8080/live/10092025/10092025/71.m3u8
+STAR SPORTS SL 2 HD (S3) | Sports |  | http://11.11.11.11:8282/STAR.SPORTS.SEL.2.HD/index.m3u8
+STAR SPORTS SL 2 HD (S4) | Sports |  | http://172.19.178.180/play.php?id=6057082084&name=Star%20Sports%20Select%202&ext=.m3u8
+STAR SPORTS SL 2 HD (S5) | Sports |  | http://redforce.live/player.php?stream=16&name=STAR%20SPORTS%20SELECT%202%20HD
+STAR-SPORTS.3 (S1) | Sports | https://i.imgur.com/dbp2Mig.png | http://172.21.22.23:8080/7654321/1234567/109
+STAR-SPORTS.3 (S2) | Sports | https://i.imgur.com/dbp2Mig.png | http://100.64.32.2:8080/live/10092025/10092025/72.m3u8
+STAR-SPORTS.3 (S3) | Sports | https://i.imgur.com/dbp2Mig.png | http://11.11.11.11:8282/STAR-SPORTS.3/index.m3u8
+STAR-SPORTS.3 (S4) | Sports | https://i.imgur.com/dbp2Mig.png | http://172.19.178.180/play.php?id=4340463126&name=Star%20Sports%203&ext=.m3u8
+STAR-SPORTS.3 (S5) | Sports | https://i.imgur.com/dbp2Mig.png | http://redforce.live/player.php?stream=31&name=STAR%20SPORTS%203
+EUROSPORTS.HD (S1) | Sports |  | http://172.21.22.23:8080/7654321/1234567/110
+EUROSPORTS.HD (S2) | Sports |  | http://100.64.32.2:8080/live/10092025/10092025/73.m3u8
+EUROSPORTS.HD (S3) | Sports |  | http://11.11.11.11:8282/EUROSPORTS.HD/index.m3u8
+EUROSPORTS.HD (S5) | Sports |  | http://redforce.live/player.php?stream=40&name=EUROSPORTS%20HD
+A.SPORTS.HD (S1) | Sports | https://i.imgur.com/EVJuFRs.png | http://172.21.22.23:8080/7654321/1234567/111
+A.SPORTS.HD (S2) | Sports | https://i.imgur.com/EVJuFRs.png | http://100.64.32.2:8080/live/10092025/10092025/75.m3u8
+A.SPORTS.HD (S3) | Sports | https://i.imgur.com/EVJuFRs.png | http://11.11.11.11:8282/A.SPORTS.HD/index.m3u8
+A.SPORTS.HD (S4) | Sports | https://i.imgur.com/EVJuFRs.png | http://172.19.178.180/play.php?id=2304607638&name=A%20Sports&ext=.m3u8
+A.SPORTS.HD (S5) | Sports | https://i.imgur.com/EVJuFRs.png | http://redforce.live/player.php?stream=88&name=A%20SPORTS%20HD
+PTV-SPORTS-HD (S1) | Sports | https://i.imgur.com/CPm6GHA.png | http://172.21.22.23:8080/7654321/1234567/112
+PTV-SPORTS-HD (S2) | Sports | https://i.imgur.com/CPm6GHA.png | http://100.64.32.2:8080/live/10092025/10092025/74.m3u8
+PTV-SPORTS-HD (S3) | Sports | https://i.imgur.com/CPm6GHA.png | http://11.11.11.11:8282/PTV-SPORTS-HD/index.m3u8
+PTV-SPORTS-HD (S4) | Sports | https://i.imgur.com/CPm6GHA.png | http://172.19.178.180/play.php?id=7481145845&name=PTV%20Sports&ext=.m3u8
+PTV-SPORTS-HD (S5) | Sports | https://i.imgur.com/CPm6GHA.png | http://redforce.live/player.php?stream=92&name=PTV%20SPORTS%20HD
+TNT SPORT 1 HD (S1) | Sports | https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true | http://172.21.22.23:8080/7654321/1234567/113
+TNT SPORT 1 HD (S2) | Sports | https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true | http://100.64.32.2:8080/live/10092025/10092025/77.m3u8
+TNT SPORTS 2 HD (S1) | Sports | https://i.imgur.com/E6pLvOV.png | http://172.21.22.23:8080/7654321/1234567/114
+TNT SPORTS 2 HD (S2) | Sports | https://i.imgur.com/E6pLvOV.png | http://100.64.32.2:8080/live/10092025/10092025/78.m3u8
+TNT SPORTS 3 HD (S1) | Sports | https://i.imgur.com/LFSMbpN.png | http://172.21.22.23:8080/7654321/1234567/115
+TNT SPORTS 3 HD (S2) | Sports | https://i.imgur.com/LFSMbpN.png | http://100.64.32.2:8080/live/10092025/10092025/79.m3u8
+TNT SPORTS 4 HD (S1) | Sports | https://i.imgur.com/Am70nWY.png | http://172.21.22.23:8080/7654321/1234567/116
+TNT SPORTS 4 HD (S2) | Sports | https://i.imgur.com/Am70nWY.png | http://100.64.32.2:8080/live/10092025/10092025/80.m3u8
+WILLOW CRICKET HD (S1) | Sports | https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png | http://172.21.22.23:8080/7654321/1234567/117
+WILLOW CRICKET HD (S2) | Sports | https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png | http://100.64.32.2:8080/live/10092025/10092025/95.m3u8
+STPORTS345 (S1) | All Channels |  | http://172.21.22.23:8080/7654321/1234567/118
+SKY SPORTS CRICKET HD (S1) | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png | http://172.21.22.23:8080/7654321/1234567/119
+SKY SPORTS CRICKET HD (S2) | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png | http://100.64.32.2:8080/live/10092025/10092025/97.m3u8
+SKY SPORTS GOLF HD (S1) | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1322.png | http://172.21.22.23:8080/7654321/1234567/120
+SKY SPORTS GOLF HD (S2) | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1322.png | http://100.64.32.2:8080/live/10092025/10092025/92.m3u8
+NBC GOLF HD (S1) | Entertainment |  | http://172.21.22.23:8080/7654321/1234567/121
+NBC GOLF HD (S2) | Entertainment |  | http://100.64.32.2:8080/live/10092025/10092025/93.m3u8
+B4U MOVIES (S1) | All Channels |  | http://172.21.22.23:8080/7654321/1234567/122
+BEIN SPORTS 1 ENG (S1) | Sports | https://i.imgur.com/Vtk2cGI.png | http://172.21.22.23:8080/7654321/1234567/123
+BEIN SPORTS 1 ENG (S2) | Sports | https://i.imgur.com/Vtk2cGI.png | http://100.64.32.2:8080/live/10092025/10092025/86.m3u8
+BEIN SPORTS 2 ENG (S1) | Sports | https://i.imgur.com/vUJZSvs.png | http://172.21.22.23:8080/7654321/1234567/124
+BEIN SPORTS 2 ENG (S2) | Sports | https://i.imgur.com/vUJZSvs.png | http://100.64.32.2:8080/live/10092025/10092025/87.m3u8
+24 GHANTA (S1) | News |  | http://172.21.22.23:8080/7654321/1234567/125
+24 GHANTA (S2) | News |  | http://100.64.32.2:8080/live/10092025/10092025/100.m3u8
+ABP NEWS (S1) | News | https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/126
+ABP NEWS (S2) | News | https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/103.m3u8
+GEO.NEWS.HD (S1) | News | https://i.imgur.com/Op4EsaB.png | http://172.21.22.23:8080/7654321/1234567/127
+GEO.NEWS.HD (S2) | News | https://i.imgur.com/Op4EsaB.png | http://100.64.32.2:8080/live/10092025/10092025/105.m3u8
+GEO.NEWS.HD (S3) | News | https://i.imgur.com/Op4EsaB.png | http://11.11.11.11:8282/GEO.NEWS.HD/index.m3u8
+GEO.NEWS.HD (S4) | News | https://i.imgur.com/Op4EsaB.png | http://172.19.178.180/play.php?id=9199438358&name=Geo%20News&ext=.m3u8
+GEO.NEWS.HD (S5) | News | https://i.imgur.com/Op4EsaB.png | http://redforce.live/player.php?stream=90&name=GEO%20NEWS%20HD
+ARY NEWS ASIA (S1) | News | https://i.imgur.com/R4KtTbJ.jpg | http://172.21.22.23:8080/7654321/1234567/128
+ARY NEWS ASIA (S2) | News | https://i.imgur.com/R4KtTbJ.jpg | http://100.64.32.2:8080/live/10092025/10092025/106.m3u8
+AL JAZEERA NEWS (S1) | News |  | http://172.21.22.23:8080/7654321/1234567/129
+AL JAZEERA NEWS (S2) | News |  | http://100.64.32.2:8080/live/10092025/10092025/108.m3u8
+AL JAZEERA NEWS (S3) | News |  | http://11.11.11.11:8282/ALJAZEERA.HD/index.m3u8
+AL JAZEERA NEWS (S4) | News |  | http://172.19.178.180/play.php?id=6661542797&name=Al%20Jazeera&ext=.m3u8
+AL JAZEERA NEWS (S5) | News |  | http://redforce.live/player.php?stream=85&name=ALJAZEETA%20HD
+BBC WORLD (S1) | News | https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/130
+BBC WORLD (S2) | News | https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/109.m3u8
+BBC WORLD (S3) | News | https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540 | http://11.11.11.11:8282/BBC.NEWS/index.m3u8
+BBC WORLD (S5) | News | https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540 | http://redforce.live/player.php?stream=55&name=BBC%20NEWS
+CNN INTERNATIONAL (S1) | Entertainment | https://i.imgur.com/dfxefQw.png | http://172.21.22.23:8080/7654321/1234567/131
+CNN INTERNATIONAL (S2) | Entertainment | https://i.imgur.com/dfxefQw.png | http://100.64.32.2:8080/live/10092025/10092025/110.m3u8
+CGTN NEWS (S1) | News | https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Estrella_TV_Logo_2020.png/500px-Estrella_TV_Logo_2020.png | http://172.21.22.23:8080/7654321/1234567/132
+CGTN NEWS (S2) | News | https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Estrella_TV_Logo_2020.png/500px-Estrella_TV_Logo_2020.png | http://100.64.32.2:8080/live/10092025/10092025/111.m3u8
+DW ENGLISH HD (S1) | Entertainment |  | http://172.21.22.23:8080/7654321/1234567/133
+DW ENGLISH HD (S2) | Entertainment |  | http://100.64.32.2:8080/live/10092025/10092025/112.m3u8
+DW ENGLISH HD (S3) | Entertainment |  | http://11.11.11.11:8282/DW.NEWS.HD/index.m3u8
+DISCOVERY.HD (S1) | Documentary | https://i.imgur.com/bZpe8af.png | http://172.21.22.23:8080/7654321/1234567/134
+DISCOVERY.HD (S2) | Documentary | https://i.imgur.com/bZpe8af.png | http://100.64.32.2:8080/live/10092025/10092025/115.m3u8
+DISCOVERY.HD (S3) | Documentary | https://i.imgur.com/bZpe8af.png | http://11.11.11.11:8282/DISCOVERY.HD/index.m3u8
+DISCOVERY.HD (S4) | Documentary | https://i.imgur.com/bZpe8af.png | http://172.19.178.180/play.php?id=2457477317&name=Discovery&ext=.m3u8
+DISCOVERY.HD (S5) | Documentary | https://i.imgur.com/bZpe8af.png | http://redforce.live/player.php?stream=22&name=DISCOVERY%20HD
+NATGEO.HD (S1) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png | http://172.21.22.23:8080/7654321/1234567/135
+NATGEO.HD (S2) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png | http://100.64.32.2:8080/live/10092025/10092025/116.m3u8
+NATGEO.HD (S3) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png | http://11.11.11.11:8282/NATGEO.HD/index.m3u8
+NATGEO.HD (S4) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png | http://172.19.178.180/play.php?id=9224289217&name=National%20Geographic&ext=.m3u8
+NATGEO.HD (S5) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png | http://redforce.live/player.php?stream=25&name=NATGEO%20HD
+NATGEO.WILD.HD (S1) | Documentary |  | http://172.21.22.23:8080/7654321/1234567/136
+NATGEO.WILD.HD (S2) | Documentary |  | http://100.64.32.2:8080/live/10092025/10092025/117.m3u8
+NATGEO.WILD.HD (S3) | Documentary |  | http://11.11.11.11:8282/NATGEO.WILD.HD/index.m3u8
+NATGEO.WILD.HD (S4) | Documentary |  | http://172.19.178.180/play.php?id=8207841074&name=Nat%20Geo%20Wild&ext=.m3u8
+NATGEO.WILD.HD (S5) | Documentary |  | http://redforce.live/player.php?stream=23&name=NATGEO%20WILD%20HD
+ANIMAL.PLANET.HD (S1) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png | http://172.21.22.23:8080/7654321/1234567/137
+ANIMAL.PLANET.HD (S2) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png | http://100.64.32.2:8080/live/10092025/10092025/118.m3u8
+ANIMAL.PLANET.HD (S3) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png | http://11.11.11.11:8282/ANIMAL.PLANET.HD/index.m3u8
+ANIMAL.PLANET.HD (S4) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png | http://172.19.178.180/play.php?id=5948739710&name=Animal%20Planet&ext=.m3u8
+ANIMAL.PLANET.HD (S5) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png | http://redforce.live/player.php?stream=26&name=ANIMAL%20PLANET%20HD
+SONY.BBC.EARTH.HD (S1) | Documentary | https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/138
+SONY.BBC.EARTH.HD (S2) | Documentary | https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/119.m3u8
+SONY.BBC.EARTH.HD (S3) | Documentary | https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540 | http://11.11.11.11:8282/SONY.BBC.EARTH.HD/index.m3u8
+SONY.BBC.EARTH.HD (S4) | Documentary | https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540 | http://172.19.178.180/play.php?id=1833785474&name=Sony%20BBC%20Earth&ext=.m3u8
+SONY.BBC.EARTH.HD (S5) | Documentary | https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540 | http://redforce.live/player.php?stream=6&name=SONY%20BBC%20EARTH%20HD
+TRAVELXP.HD (S1) | Documentary | https://i.imgur.com/HUWEnc5.png | http://172.21.22.23:8080/7654321/1234567/139
+TRAVELXP.HD (S2) | Documentary | https://i.imgur.com/HUWEnc5.png | http://100.64.32.2:8080/live/10092025/10092025/120.m3u8
+TRAVELXP.HD (S3) | Documentary | https://i.imgur.com/HUWEnc5.png | http://11.11.11.11:8282/TRAVELXP.HD/index.m3u8
+TRAVELXP.HD (S5) | Documentary | https://i.imgur.com/HUWEnc5.png | http://redforce.live/player.php?stream=62&name=TRAVEL%20XP
+HISTORY TV HD (S1) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/500px-History_Logo.svg.png | http://172.21.22.23:8080/7654321/1234567/140
+HISTORY TV HD (S2) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/500px-History_Logo.svg.png | http://100.64.32.2:8080/live/10092025/10092025/121.m3u8
+HISTORY TV HD (S3) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/500px-History_Logo.svg.png | http://11.11.11.11:8282/HISTORY.TV.18.HD/index.m3u8
+HISTORY TV HD (S4) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/500px-History_Logo.svg.png | http://172.19.178.180/play.php?id=5403819273&name=History%20TV18&ext=.m3u8
+HISTORY TV HD (S5) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/500px-History_Logo.svg.png | http://redforce.live/player.php?stream=15&name=HISTORY%20TV%20HD
+TLC.HD (S1) | Documentary | https://i.imgur.com/w7W9vqT.png | http://172.21.22.23:8080/7654321/1234567/141
+TLC.HD (S2) | Documentary | https://i.imgur.com/w7W9vqT.png | http://100.64.32.2:8080/live/10092025/10092025/122.m3u8
+TLC.HD (S3) | Documentary | https://i.imgur.com/w7W9vqT.png | http://11.11.11.11:8282/TLC.HD/index.m3u8
+TLC.HD (S5) | Documentary | https://i.imgur.com/w7W9vqT.png | http://redforce.live/player.php?stream=9&name=TLC%20HD
+CARTOON NETWORK HD (S1) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://172.21.22.23:8080/7654321/1234567/142
+CARTOON NETWORK HD (S2) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://100.64.32.2:8080/live/10092025/10092025/124.m3u8
+CARTOON NETWORK HD (S3) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://11.11.11.11:8282/CARTON.NETWORK.HD/index.m3u8
+CARTOON NETWORK HD (S4) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://172.19.178.180/play.php?id=9437703197&name=Cartoon%20Network%20HD%2B&ext=.m3u8
+CARTOON NETWORK HD (S5) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://redforce.live/player.php?stream=8&name=CARTOON%20NETWORK
+NICK TV HD+ (S1) | Kids | https://i.imgur.com/E84jnP8.png | http://172.21.22.23:8080/7654321/1234567/143
+NICK TV HD+ (S2) | Kids | https://i.imgur.com/E84jnP8.png | http://100.64.32.2:8080/live/10092025/10092025/125.m3u8
+NICK TV HD+ (S4) | Kids | https://i.imgur.com/E84jnP8.png | http://172.19.178.180/play.php?id=6555613774&name=Nick&ext=.m3u8
+NICK TV HD+ (S5) | Kids | https://i.imgur.com/E84jnP8.png | http://redforce.live/player.php?stream=46&name=NICK
+DISNEY INT. HD (S1) | Kids | https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg | http://172.21.22.23:8080/7654321/1234567/144
+DISNEY INT. HD (S2) | Kids | https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg | http://100.64.32.2:8080/live/10092025/10092025/126.m3u8
+NICK (S1) | Kids | https://i.imgur.com/E84jnP8.png | http://172.21.22.23:8080/7654321/1234567/146
+NICK (S2) | Kids | https://i.imgur.com/E84jnP8.png | http://100.64.32.2:8080/live/10092025/10092025/125.m3u8
+NICK (S3) | Kids | https://i.imgur.com/E84jnP8.png | http://11.11.11.11:8282/NICK/index.m3u8
+NICK (S4) | Kids | https://i.imgur.com/E84jnP8.png | http://172.19.178.180/play.php?id=6555613774&name=Nick&ext=.m3u8
+NICK (S5) | Kids | https://i.imgur.com/E84jnP8.png | http://redforce.live/player.php?stream=46&name=NICK
+SONIC (S1) | Kids | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6294/1782290926294-h.jpg | http://172.21.22.23:8080/7654321/1234567/147
+SONIC (S2) | Kids | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6294/1782290926294-h.jpg | http://100.64.32.2:8080/live/10092025/10092025/129.m3u8
+SONIC (S3) | Kids | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6294/1782290926294-h.jpg | http://11.11.11.11:8282/SONIC/index.m3u8
+SONIC (S4) | Kids | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6294/1782290926294-h.jpg | http://172.19.178.180/play.php?id=3785401010&name=Sonic&ext=.m3u8
+SONIC (S5) | Kids | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6294/1782290926294-h.jpg | http://redforce.live/player.php?stream=45&name=SONIC
+POGO (S1) | Kids | https://dtil.tmsimg.com/assets/s143663_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/148
+POGO (S2) | Kids | https://dtil.tmsimg.com/assets/s143663_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/130.m3u8
+POGO (S3) | Kids | https://dtil.tmsimg.com/assets/s143663_ld_h15_aa.png?lock=720x540 | http://11.11.11.11:8282/POGO/index.m3u8
+POGO (S4) | Kids | https://dtil.tmsimg.com/assets/s143663_ld_h15_aa.png?lock=720x540 | http://172.19.178.180/play.php?id=4367965219&name=Pogo&ext=.m3u8
+POGO (S5) | Kids | https://dtil.tmsimg.com/assets/s143663_ld_h15_aa.png?lock=720x540 | http://redforce.live/player.php?stream=48&name=POGO
+NICK JUNIOR (S1) | Kids | https://i.imgur.com/E84jnP8.png | http://172.21.22.23:8080/7654321/1234567/149
+NICK JUNIOR (S2) | Kids | https://i.imgur.com/E84jnP8.png | http://100.64.32.2:8080/live/10092025/10092025/131.m3u8
+NICK JUNIOR (S3) | Kids | https://i.imgur.com/E84jnP8.png | http://11.11.11.11:8282/NICK.JR/index.m3u8
+NICK JUNIOR (S4) | Kids | https://i.imgur.com/E84jnP8.png | http://172.19.178.180/play.php?id=8357475622&name=Nick%20Jr&ext=.m3u8
+NICK JUNIOR (S5) | Kids | https://i.imgur.com/E84jnP8.png | http://redforce.live/player.php?stream=51&name=NICK%20JR
+HUNGAMA (S1) | Kids |  | http://172.21.22.23:8080/7654321/1234567/150
+HUNGAMA (S2) | Kids |  | http://100.64.32.2:8080/live/10092025/10092025/133.m3u8
+HUNGAMA (S3) | Kids |  | http://11.11.11.11:8282/HUNGAMA/index.m3u8
+HUNGAMA (S4) | Kids |  | http://172.19.178.180/play.php?id=1370646540&name=Hungama&ext=.m3u8
+HUNGAMA (S5) | Kids |  | http://redforce.live/player.php?stream=49&name=HUNGAMA
+DISCOVERY KIDS (S1) | Entertainment | https://i.imgur.com/2JPtmZR.png | http://172.21.22.23:8080/7654321/1234567/151
+DISCOVERY KIDS (S2) | Entertainment | https://i.imgur.com/2JPtmZR.png | http://100.64.32.2:8080/live/10092025/10092025/134.m3u8
+DISCOVERY KIDS (S4) | Entertainment | https://i.imgur.com/2JPtmZR.png | http://172.19.178.180/play.php?id=8944369190&name=Discovery%20Kids&ext=.m3u8
+DISNEY JUNIOR (S1) | Kids | https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg | http://172.21.22.23:8080/7654321/1234567/152
+DISNEY JUNIOR (S2) | Kids | https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg | http://100.64.32.2:8080/live/10092025/10092025/136.m3u8
+DISNEY JUNIOR (S5) | Kids | https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg | http://redforce.live/player.php?stream=121&name=DISNEY%20JUNIAR
+SONY.PIX.HD (S1) | Movies | https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/153
+SONY.PIX.HD (S2) | Movies | https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/137.m3u8
+SONY.PIX.HD (S3) | Movies | https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540 | http://11.11.11.11:8282/SONY.PIX.HD/index.m3u8
+SONY.PIX.HD (S4) | Movies | https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540 | http://172.19.178.180/play.php?id=7806539749&name=Sony%20Pix&ext=.m3u8
+SONY.PIX.HD (S5) | Movies | https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540 | http://redforce.live/player.php?stream=32&name=SONY%20PIX%20HD
+UNITE 8 SPORTS 2 HD (S1) | Sports |  | http://172.21.22.23:8080/7654321/1234567/154
+COLORS INFINITY HD (S1) | Entertainment | https://dtil.tmsimg.com/assets/s158150_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/155
+COLORS INFINITY HD (S2) | Entertainment | https://dtil.tmsimg.com/assets/s158150_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/140.m3u8
+STAR.MOVIES.HD (S1) | Movies | https://dtil.tmsimg.com/assets/s143829_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/156
+STAR.MOVIES.HD (S2) | Movies | https://dtil.tmsimg.com/assets/s143829_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/141.m3u8
+STAR.MOVIES.HD (S3) | Movies | https://dtil.tmsimg.com/assets/s143829_ld_h15_aa.png?lock=720x540 | http://11.11.11.11:8282/STAR.MOVIES.HD/index.m3u8
+STAR.MOVIES.HD (S4) | Movies | https://dtil.tmsimg.com/assets/s143829_ld_h15_aa.png?lock=720x540 | http://172.19.178.180/play.php?id=7779709017&name=Star%20Movies&ext=.m3u8
+STAR.MOVIES.HD (S5) | Movies | https://dtil.tmsimg.com/assets/s143829_ld_h15_aa.png?lock=720x540 | http://redforce.live/player.php?stream=38&name=STAR%20MOVIES%20HD
+STAR.MOVIES.SEL.HD (S1) | Movies | https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/157
+STAR.MOVIES.SEL.HD (S2) | Movies | https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/142.m3u8
+STAR.MOVIES.SEL.HD (S3) | Movies | https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png?lock=720x540 | http://11.11.11.11:8282/STAR.MOVIES.SEL.HD/index.m3u8
+STAR.MOVIES.SEL.HD (S4) | Movies | https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png?lock=720x540 | http://172.19.178.180/play.php?id=6872797888&name=Star%20Movies%20Select&ext=.m3u8
+STAR.MOVIES.SEL.HD (S5) | Movies | https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png?lock=720x540 | http://redforce.live/player.php?stream=27&name=STAR%20MOVIES%20SELECT%20HD
+MN+ HD (S1) | Entertainment |  | http://172.21.22.23:8080/7654321/1234567/158
+MN+ HD (S2) | Entertainment |  | http://100.64.32.2:8080/live/10092025/10092025/143.m3u8
+MN+ HD (S4) | Entertainment |  | http://172.19.178.180/play.php?id=9436571052&name=MN%2B&ext=.m3u8
+MN+ HD (S5) | Entertainment |  | http://redforce.live/player.php?stream=36&name=MN%20PLUS
+MOVIES.NOW.HD (S1) | Movies | https://dtil.tmsimg.com/assets/s147571_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/159
+MOVIES.NOW.HD (S2) | Movies | https://dtil.tmsimg.com/assets/s147571_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/144.m3u8
+MOVIES.NOW.HD (S3) | Movies | https://dtil.tmsimg.com/assets/s147571_ld_h15_aa.png?lock=720x540 | http://11.11.11.11:8282/MOVIES.NOW.HD/index.m3u8
+MOVIES.NOW.HD (S4) | Movies | https://dtil.tmsimg.com/assets/s147571_ld_h15_aa.png?lock=720x540 | http://172.19.178.180/play.php?id=3445635147&name=Movies%20Now&ext=.m3u8
+MOVIES.NOW.HD (S5) | Movies | https://dtil.tmsimg.com/assets/s147571_ld_h15_aa.png?lock=720x540 | http://redforce.live/player.php?stream=39&name=MOVIES%20NOW%20HD
+COLOR CIMEPLEX HD (S1) | All Channels |  | http://172.21.22.23:8080/7654321/1234567/160
+& PRIVE HD (S1) | Entertainment |  | http://172.21.22.23:8080/7654321/1234567/161
+& PRIVE HD (S2) | Entertainment |  | http://100.64.32.2:8080/live/10092025/10092025/146.m3u8
+& PRIVE HD (S3) | Entertainment |  | http://11.11.11.11:8282/AND.PRIVE.HD/index.m3u8
+& PRIVE HD (S5) | Entertainment |  | http://redforce.live/player.php?stream=107&name=MAX%201
+ROMEDY.NOW (S1) | Movies | https://dtil.tmsimg.com/assets/s143729_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/162
+ROMEDY.NOW (S2) | Movies | https://dtil.tmsimg.com/assets/s143729_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/150.m3u8
+ROMEDY.NOW (S3) | Movies | https://dtil.tmsimg.com/assets/s143729_ld_h15_aa.png?lock=720x540 | http://11.11.11.11:8282/ROMEDY.NOW/index.m3u8
+ROMEDY.NOW (S4) | Movies | https://dtil.tmsimg.com/assets/s143729_ld_h15_aa.png?lock=720x540 | http://172.19.178.180/play.php?id=7165719011&name=Romedy%20Now&ext=.m3u8
+ROMEDY.NOW (S5) | Movies | https://dtil.tmsimg.com/assets/s143729_ld_h15_aa.png?lock=720x540 | http://redforce.live/player.php?stream=34&name=ROMEDY%20NOW
+MNX.HD (S1) | Movies | https://dtil.tmsimg.com/assets/s147570_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/163
+MNX.HD (S2) | Movies | https://dtil.tmsimg.com/assets/s147570_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/151.m3u8
+MNX.HD (S3) | Movies | https://dtil.tmsimg.com/assets/s147570_ld_h15_aa.png?lock=720x540 | http://11.11.11.11:8282/MNX.HD/index.m3u8
+MNX.HD (S4) | Movies | https://dtil.tmsimg.com/assets/s147570_ld_h15_aa.png?lock=720x540 | http://172.19.178.180/play.php?id=9911528458&name=MNX&ext=.m3u8
+MNX.HD (S5) | Movies | https://dtil.tmsimg.com/assets/s147570_ld_h15_aa.png?lock=720x540 | http://redforce.live/player.php?stream=33&name=MNX%20HD
+SANGEET BANGLA (S1) | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG00211H7T.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/164
+SANGEET BANGLA (S2) | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG00211H7T.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/152.m3u8
+SANGEET BANGLA (S4) | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG00211H7T.png?lock=720x540 | http://172.19.178.180/play.php?id=3507495952&name=Sangeet%20Bangla&ext=.m3u8
+SANGEET BANGLA (S5) | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG00211H7T.png?lock=720x540 | http://redforce.live/player.php?stream=120&name=Sangeet%20Bangla
+9XM (S1) | Entertainment | https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/165
+9XM (S2) | Entertainment | https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/153.m3u8
+9XM (S5) | Entertainment | https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540 | http://redforce.live/player.php?stream=115&name=9XM%20MUSIC
+B4U MUSIC (S1) | All Channels |  | http://172.21.22.23:8080/7654321/1234567/166
+MTV INDIA HD (S1) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png | http://172.21.22.23:8080/7654321/1234567/167
+MTV INDIA HD (S2) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png | http://100.64.32.2:8080/live/10092025/10092025/155.m3u8
+MTV INDIA HD (S5) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png | http://redforce.live/player.php?stream=119&name=MTV%20India
+PEACE.TV.BANGLA.HD (S1) | Religious | https://i.imgur.com/1ztVXUi.png | http://172.21.22.23:8080/7654321/1234567/168
+PEACE.TV.BANGLA.HD (S2) | Religious | https://i.imgur.com/1ztVXUi.png | http://100.64.32.2:8080/live/10092025/10092025/157.m3u8
+PEACE.TV.BANGLA.HD (S3) | Religious | https://i.imgur.com/1ztVXUi.png | http://11.11.11.11:8282/PEACE.TV.BANGLA.HD/index.m3u8
+PEACE.TV.BANGLA.HD (S4) | Religious | https://i.imgur.com/1ztVXUi.png | http://172.19.178.180/play.php?id=6713293530&name=Peace%20TV%20Bangla&ext=.m3u8
+PEACE.TV.BANGLA.HD (S5) | Religious | https://i.imgur.com/1ztVXUi.png | http://redforce.live/player.php?stream=86&name=PEACE%20TV%20BANGLA
+SAUDI QURAN (S1) | Religious |  | http://172.21.22.23:8080/7654321/1234567/169
+SAUDI QURAN (S2) | Religious |  | http://100.64.32.2:8080/live/10092025/10092025/158.m3u8
+SAUDI SUNNAH (S1) | Religious |  | http://172.21.22.23:8080/7654321/1234567/170
+SAUDI SUNNAH (S2) | Religious |  | http://100.64.32.2:8080/live/10092025/10092025/159.m3u8
+DISNEY CHANNELS (S1) | Kids | https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg | http://172.21.22.23:8080/7654321/1234567/171
+DISNEY CHANNELS (S2) | Kids | https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg | http://100.64.32.2:8080/live/10092025/10092025/135.m3u8
+CHANNEL 9 HD (S1) | Entertainment | https://www.nineforbrands.com.au/wp-content/uploads/2025/06/9_BLUE.png | http://172.21.22.23:8080/7654321/1234567/172
+CHANNEL 9 HD (S2) | Entertainment | https://www.nineforbrands.com.au/wp-content/uploads/2025/06/9_BLUE.png | http://100.64.32.2:8080/live/10092025/10092025/32.m3u8
+CHANNEL 9 HD (S4) | Entertainment | https://www.nineforbrands.com.au/wp-content/uploads/2025/06/9_BLUE.png | http://172.19.178.180/play.php?id=2592827905&name=Channel%209&ext=.m3u8
+R.TV BANGLA NEWS (S1) | Bangla |  | http://172.21.22.23:8080/7654321/1234567/173
+R.TV BANGLA NEWS (S2) | Bangla |  | http://100.64.32.2:8080/live/10092025/10092025/101.m3u8
+SONY SAB HD (S1) | Entertainment | https://jiotvimages.cdn.jio.com/dare_images/images/channel/70954ffc9bae055e09e48393b47570ea.png | http://172.21.22.23:8080/7654321/1234567/174
+SONY SAB HD (S2) | Entertainment | https://jiotvimages.cdn.jio.com/dare_images/images/channel/70954ffc9bae055e09e48393b47570ea.png | http://100.64.32.2:8080/live/10092025/10092025/47.m3u8
+AKASH 8 (S1) | All Channels |  | http://172.21.22.23:8080/7654321/1234567/175
+BIJOY.TV.HD (S1) | Entertainment | https://i.imgur.com/Faetm0C.png | http://172.21.22.23:8080/7654321/1234567/176
+BIJOY.TV.HD (S3) | Entertainment | https://i.imgur.com/Faetm0C.png | http://11.11.11.11:8282/BIJOY.TV.HD/index.m3u8
+BIJOY.TV.HD (S4) | Entertainment | https://i.imgur.com/Faetm0C.png | http://172.19.178.180/play.php?id=4930408616&name=Bijoy%20TV&ext=.m3u8
+BTV NEWS HD (S1) | News | https://www.btvlive.gov.bd/_next/image?url=https%3A%2F%2Fd38ll44lbmt52p.cloudfront.net%2Fcms%2Fchannel_poster%2F1735648543857_Poster.jpg&w=3840&q=75 | http://172.21.22.23:8080/7654321/1234567/177
+BTV NEWS HD (S2) | News | https://www.btvlive.gov.bd/_next/image?url=https%3A%2F%2Fd38ll44lbmt52p.cloudfront.net%2Fcms%2Fchannel_poster%2F1735648543857_Poster.jpg&w=3840&q=75 | http://100.64.32.2:8080/live/10092025/10092025/2.m3u8
+BTV NEWS HD (S4) | News | https://www.btvlive.gov.bd/_next/image?url=https%3A%2F%2Fd38ll44lbmt52p.cloudfront.net%2Fcms%2Fchannel_poster%2F1735648543857_Poster.jpg&w=3840&q=75 | http://172.19.178.180/play.php?id=9799770931&name=BTV%20News&ext=.m3u8
+SAMAA TV (S1) | Entertainment | https://i.imgur.com/r3U4A1P.png | http://172.21.22.23:8080/7654321/1234567/178
+SAMAA TV (S2) | Entertainment | https://i.imgur.com/r3U4A1P.png | http://100.64.32.2:8080/live/10092025/10092025/107.m3u8
+HUM TV HD (S1) | Entertainment | https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png | http://172.21.22.23:8080/7654321/1234567/179
+HUM TV HD (S2) | Entertainment | https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png | http://100.64.32.2:8080/live/10092025/10092025/52.m3u8
+HUM TV HD (S4) | Entertainment | https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png | http://172.19.178.180/play.php?id=1423027114&name=Hum%20TV&ext=.m3u8
+HUM TV HD (S5) | Entertainment | https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png | http://redforce.live/player.php?stream=89&name=HUM%20TV
+AAJ TAK (S1) | Entertainment | https://i.imgur.com/JYLmXy4.png | http://172.21.22.23:8080/7654321/1234567/180
+AAJ TAK (S2) | Entertainment | https://i.imgur.com/JYLmXy4.png | http://100.64.32.2:8080/live/10092025/10092025/104.m3u8
+NDTV 24x7 (S1) | News | https://dtil.tmsimg.com/assets/s154895_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/181
+NDTV 24x7 (S2) | News | https://dtil.tmsimg.com/assets/s154895_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/113.m3u8
+NDTV INDIA (S1) | Entertainment | https://dtil.tmsimg.com/assets/s157588_ld_h15_aa.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/182
+NDTV INDIA (S2) | Entertainment | https://dtil.tmsimg.com/assets/s157588_ld_h15_aa.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/114.m3u8
+CHANNEL S (S1) | Entertainment | https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png | http://172.21.22.23:8080/7654321/1234567/183
+CHANNEL S (S2) | Entertainment | https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png | http://100.64.32.2:8080/live/10092025/10092025/160.m3u8
+DISCOVERY SCIENCE (S1) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png | http://172.21.22.23:8080/7654321/1234567/184
+DISCOVERY SCIENCE (S2) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png | http://100.64.32.2:8080/live/10092025/10092025/123.m3u8
+DISCOVERY SCIENCE (S4) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png | http://172.19.178.180/play.php?id=6817203578&name=Discovery%20Science&ext=.m3u8
+ID DISCOVERY (S1) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png | http://172.21.22.23:8080/7654321/1234567/185
+ID DISCOVERY (S4) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png | http://172.19.178.180/play.php?id=1585813734&name=Investigation%20Discovery&ext=.m3u8
+MADANI.TV.HD (S1) | Religious | https://i.imgur.com/8aonQ0v.png | http://172.21.22.23:8080/7654321/1234567/186
+MADANI.TV.HD (S3) | Religious | https://i.imgur.com/8aonQ0v.png | http://11.11.11.11:8282/MADANI.TV.HD/index.m3u8
+MADANI.TV.HD (S4) | Religious | https://i.imgur.com/8aonQ0v.png | http://172.19.178.180/play.php?id=7398526366&name=Madani%20Channel%20Bangla&ext=.m3u8
+MADANI.TV.HD (S5) | Religious | https://i.imgur.com/8aonQ0v.png | http://redforce.live/player.php?stream=83&name=MADANI%20TV%20HD
+GLOBAL TV (S1) | Entertainment | https://i.imgur.com/z6srIMD.png | http://172.21.22.23:8080/7654321/1234567/187
+GLOBAL TV (S5) | Entertainment | https://i.imgur.com/z6srIMD.png | http://redforce.live/player.php?stream=124&name=Global%20Tv
+NEXUS TV HD (S1) | Entertainment | https://i.imgur.com/XcJZKg4.png | http://172.21.22.23:8080/7654321/1234567/188
+ZEE NEWS (S1) | News | https://dtil.tmsimg.com/assets/GNLZZGG0023VWYC.png?lock=720x540 | http://172.21.22.23:8080/7654321/1234567/189
+ZEE NEWS (S2) | News | https://dtil.tmsimg.com/assets/GNLZZGG0023VWYC.png?lock=720x540 | http://100.64.32.2:8080/live/10092025/10092025/102.m3u8
+GEO SUPER SPORTS (S1) | Sports |  | http://172.21.22.23:8080/7654321/1234567/190
+GEO SUPER SPORTS (S2) | Sports |  | http://100.64.32.2:8080/live/10092025/10092025/76.m3u8
+SKY SPORTS PRIMIER LEAGUE (S1) | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1303.png | http://172.21.22.23:8080/7654321/1234567/191
+SKY SPORTS PRIMIER LEAGUE (S2) | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1303.png | http://100.64.32.2:8080/live/10092025/10092025/90.m3u8
+TEN CRIKET HD (S1) | All Channels |  | http://172.21.22.23:8080/7654321/1234567/192
+STAR SPORTS 1 HD HINDI (S1) | Sports |  | http://172.21.22.23:8080/7654321/1234567/193
+SANGSAD TV HD (S1) | All Channels |  | http://172.21.22.23:8080/7654321/1234567/194
+Green TV Pakistan (S1) | Bangla |  | http://172.21.22.23:8080/7654321/1234567/196
+IQRABANGLA (S1) | Bangla |  | http://172.21.22.23:8080/7654321/1234567/197
+MUSIC INDIA (S1) | Entertainment | http://redforce.live/assets/images/Music%20India1750867544.png | http://172.21.22.23:8080/7654321/1234567/199
+MUSIC INDIA (S5) | Entertainment | http://redforce.live/assets/images/Music%20India1750867544.png | http://redforce.live/player.php?stream=118&name=Music%20India
+BEIN SPORTS HD USA (S1) | Sports | https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bein-sports-us.png | http://172.21.22.23:8080/7654321/1234567/200
+BEIN SPORTS HD USA (S2) | Sports | https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bein-sports-us.png | http://100.64.32.2:8080/live/10092025/10092025/88.m3u8
+CHANNEL 1 (S1) | Bangla |  | http://172.21.22.23:8080/7654321/1234567/201
+COLOR BANGLA CINEMA (S1) | Bangla |  | http://172.21.22.23:8080/7654321/1234567/202
+STAR NEWS HD (S1) | Bangla |  | http://172.21.22.23:8080/7654321/1234567/203
+SONY YAY (S1) | Kids | http://172.19.178.178/tv/img/sonyyay.png | http://172.21.22.23:8080/7654321/1234567/204
+SONY YAY (S3) | Kids | http://172.19.178.178/tv/img/sonyyay.png | http://11.11.11.11:8282/SONY.YAY/index.m3u8
+SONY YAY (S4) | Kids | http://172.19.178.178/tv/img/sonyyay.png | http://172.19.178.180/play.php?id=1192954694&name=Sony%20Yay&ext=.m3u8
+SONY YAY (S5) | Kids | http://172.19.178.178/tv/img/sonyyay.png | http://redforce.live/player.php?stream=93&name=SONY%20YAY
+9XM JALWA (S1) | Bangla |  | http://172.21.22.23:8080/7654321/1234567/205
+8XM (S1) | Bangla |  | http://172.21.22.23:8080/7654321/1234567/206
+JALWA (S1) | Bangla |  | http://172.21.22.23:8080/7654321/1234567/207
+ZOOM (S1) | Entertainment | http://172.19.178.178/tv/img/zoom.png | http://172.21.22.23:8080/7654321/1234567/208
+ZOOM (S3) | Entertainment | http://172.19.178.178/tv/img/zoom.png | http://11.11.11.11:8282/ZOOM.MUSIC/index.m3u8
+ZOOM (S4) | Entertainment | http://172.19.178.178/tv/img/zoom.png | http://172.19.178.180/play.php?id=4791759172&name=Zoom&ext=.m3u8
+ZOOM (S5) | Entertainment | http://172.19.178.178/tv/img/zoom.png | http://redforce.live/player.php?stream=42&name=ZOOM
+RONGEEN TV (S1) | Bangla |  | http://172.21.22.23:8080/7654321/1234567/209
+STAR SPORTS HINDI 2 HD (S2) | Sports |  | http://100.64.32.2:8080/live/10092025/10092025/69.m3u8
+WILLOW CRICKET 2 HD (S2) | Sports |  | http://100.64.32.2:8080/live/10092025/10092025/96.m3u8
+SSC SPORTS 1 HD (S2) | Sports |  | http://100.64.32.2:8080/live/10092025/10092025/89.m3u8
+SSC SPORTS 1 HD (S5) | Sports |  | http://redforce.live/player.php?stream=105&name=SSC%20SPORTS
+HUNGAMA SUPER SD (S2) | Kids |  | http://100.64.32.2:8080/live/10092025/10092025/132.m3u8
+HUNGAMA SUPER SD (S3) | Kids |  | http://11.11.11.11:8282/SUPER.HUNGAMA/index.m3u8
+HUNGAMA SUPER SD (S4) | Kids |  | http://172.19.178.180/play.php?id=9374073082&name=Super%20Hungama&ext=.m3u8
+HUNGAMA SUPER SD (S5) | Kids |  | http://redforce.live/player.php?stream=75&name=SUPER%20HUNGAMA
+&FLIX HD (S3) | Entertainment | https://i.imgur.com/N1d23J3.png | http://11.11.11.11:8282/AND.FLIX.HD/index.m3u8
+&FLIX HD (S5) | Entertainment | https://i.imgur.com/N1d23J3.png | http://redforce.live/player.php?stream=106&name=MAX%202
+MASTIII (S2) | Entertainment | https://i.imgur.com/lxgXHx4.png | http://100.64.32.2:8080/live/10092025/10092025/154.m3u8
+AKASH BANGLA (S2) | Bangla |  | http://100.64.32.2:8080/live/10092025/10092025/42.m3u8
+T SPORTS FULL HD (S1) | Sports | https://i.imgur.com/2JzlorD.png | http://172.21.22.23:8080/7654321/1234567/99
+T SPORTS FULL HD (S2) | Sports | https://i.imgur.com/2JzlorD.png | http://100.64.32.2:8080/live/10092025/10092025/62.m3u8
+T SPORTS FULL HD (S4) | Sports | https://i.imgur.com/2JzlorD.png | http://172.19.178.180/play.php?id=8525302827&name=T%20Sports&ext=.m3u8
+T SPORTS FULL HD (S5) | Sports | https://i.imgur.com/2JzlorD.png | http://redforce.live/player.php?stream=1&name=T%20SPORTS
+CARTOON NETWORK SD (S1) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://172.21.22.23:8080/7654321/1234567/145
+CARTOON NETWORK SD (S2) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://100.64.32.2:8080/live/10092025/10092025/127.m3u8
+CARTOON NETWORK SD (S4) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://172.19.178.180/play.php?id=9437703197&name=Cartoon%20Network%20HD%2B&ext=.m3u8
+CARTOON NETWORK SD (S5) | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://redforce.live/player.php?stream=8&name=CARTOON%20NETWORK
+COLORS CINEPLEX HD (S2) | Movies | http://redforce.live/assets/images/COLORS%20CINEPLEX%20HD1745033519.png | http://100.64.32.2:8080/live/10092025/10092025/58.m3u8
+COLORS CINEPLEX HD (S3) | Movies | http://redforce.live/assets/images/COLORS%20CINEPLEX%20HD1745033519.png | http://11.11.11.11:8282/COLORS.CINEPLEX.HD/index.m3u8
+COLORS CINEPLEX HD (S5) | Movies | http://redforce.live/assets/images/COLORS%20CINEPLEX%20HD1745033519.png | http://redforce.live/player.php?stream=10&name=COLORS%20CINEPLEX%20HD
+ZEE CAFE HD (S2) | Entertainment | http://redforce.live/assets/images/ZEE%20CAFE%20HD1745040102.png | http://100.64.32.2:8080/live/10092025/10092025/145.m3u8
+ZEE CAFE HD (S3) | Entertainment | http://redforce.live/assets/images/ZEE%20CAFE%20HD1745040102.png | http://11.11.11.11:8282/ZEE.CAFE.HD/index.m3u8
+ZEE CAFE HD (S5) | Entertainment | http://redforce.live/assets/images/ZEE%20CAFE%20HD1745040102.png | http://redforce.live/player.php?stream=37&name=ZEE%20CAFE%20HD
+COLORS BANGLA CINEMA (S3) | Movies | http://172.19.178.178/tv/img/colorsbanglacinema.png | http://11.11.11.11:8282/COLORS.BANGLA.CINEMA/index.m3u8
+COLORS BANGLA CINEMA (S4) | Movies | http://172.19.178.178/tv/img/colorsbanglacinema.png | http://172.19.178.180/play.php?id=5045437126&name=Colors%20Bangla%20Cinema&ext=.m3u8
+COLORS BANGLA CINEMA (S5) | Movies | http://172.19.178.178/tv/img/colorsbanglacinema.png | http://redforce.live/player.php?stream=47&name=COLORS%20BANGLA%20CINEMA
+AXN HD (S3) | Entertainment | http://172.19.178.178/tv/img/axn.png | http://11.11.11.11:8282/AXN.HD/index.m3u8
+AXN HD (S4) | Entertainment | http://172.19.178.178/tv/img/axn.png | http://172.19.178.180/play.php?id=6222271761&name=AXN&ext=.m3u8
+AXN HD (S5) | Entertainment | http://172.19.178.178/tv/img/axn.png | http://redforce.live/player.php?stream=97&name=AXN%20HD
+LOTUS TV (S3) | Entertainment | http://172.19.178.178/tv/img/lotus.png | http://11.11.11.11:8282/Lotus.TV.HD/index.m3u8
+LOTUS TV (S4) | Entertainment | http://172.19.178.178/tv/img/lotus.png | http://172.19.178.180/play.php?id=6400858744&name=Lotus&ext=.m3u8
+LOTUS TV (S5) | Entertainment | http://172.19.178.178/tv/img/lotus.png | http://redforce.live/player.php?stream=91&name=LOTUS%20TV
+ZING (S3) | Entertainment | http://172.19.178.178/tv/img/zing.png | http://11.11.11.11:8282/ZING.MUSIC/index.m3u8
+ZING (S4) | Entertainment | http://172.19.178.178/tv/img/zing.png | http://172.19.178.180/play.php?id=8093837719&name=Zing&ext=.m3u8
+ZING (S5) | Entertainment | http://172.19.178.178/tv/img/zing.png | http://redforce.live/player.php?stream=53&name=ZING
+SONY TEN 4 HD (S3) | Sports | http://172.19.178.178/tv/img/sonysportsten4.png | http://11.11.11.11:8282/SONY.SPORTS.4/index.m3u8
+SONY TEN 4 HD (S4) | Sports | http://172.19.178.178/tv/img/sonysportsten4.png | http://172.19.178.180/play.php?id=2651934258&name=Sony%20Sports%20Ten%204&ext=.m3u8
+SONY TEN 4 HD (S5) | Sports | http://172.19.178.178/tv/img/sonysportsten4.png | http://redforce.live/player.php?stream=72&name=SONY%20SPORTS%204
+ETV BAL BHARAT (S3) | Kids | http://172.19.178.178/tv/img/etvbalbharat.png | http://11.11.11.11:8282/ETV.BAL.BHARAT/index.m3u8
+ETV BAL BHARAT (S4) | Kids | http://172.19.178.178/tv/img/etvbalbharat.png | http://172.19.178.180/play.php?id=7112332526&name=ETV%20Bal%20Bharat&ext=.m3u8
+ETV BAL BHARAT (S5) | Kids | http://172.19.178.178/tv/img/etvbalbharat.png | http://redforce.live/player.php?stream=50&name=BAL%20BHARAT
+HBO HITS HD (S2) | Movies | https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hbo-hits-us.png | http://100.64.32.2:8080/live/10092025/10092025/149.m3u8
+BET HD (S2) | Entertainment | https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bet-us.png | http://100.64.32.2:8080/live/10092025/10092025/147.m3u8
+&XPLOR HD (S3) | Movies | http://redforce.live/assets/images/AND%20XPLORE1745043080.png | http://11.11.11.11:8282/XPLOR.HD/index.m3u8
+&XPLOR HD (S5) | Movies | http://redforce.live/assets/images/AND%20XPLORE1745043080.png | http://redforce.live/player.php?stream=61&name=AND%20XPLORE
+ZEE ANMOL (S4) | Entertainment | http://172.19.178.178/tv/img/zeeanmol.png | http://172.19.178.180/play.php?id=9060703016&name=Zee%20Anmol&ext=.m3u8
+ZEE BOLLYWOOD (S4) | Movies | http://172.19.178.178/tv/img/zeebollywood.png | http://172.19.178.180/play.php?id=9151424999&name=Zee%20Bollywood&ext=.m3u8
+HUM MASALA (S3) | Entertainment | http://172.19.178.178/tv/img/hummasala.png | http://11.11.11.11:8282/HUM.MASALA.TV/index.m3u8
+HUM MASALA (S4) | Entertainment | http://172.19.178.178/tv/img/hummasala.png | http://172.19.178.180/play.php?id=6774383906&name=Hum%20Masala&ext=.m3u8
+HUM SITARAY (S4) | Entertainment | http://172.19.178.178/tv/img/humsitaray.png | http://172.19.178.180/play.php?id=7933363512&name=Hum%20Sitaray&ext=.m3u8
+DISCOVERY TURBO (S4) | Documentary | http://172.19.178.178/tv/img/discoveryturbo.png | http://172.19.178.180/play.php?id=9848968731&name=Discovery%20Turbo&ext=.m3u8
+ISLAM CHANNEL BANGLA (S4) | Religious | http://172.19.178.178/tv/img/islamchannelbangla.png | http://172.19.178.180/play.php?id=4952610274&name=Islam%20Channel%20Bangla&ext=.m3u8
