@@ -1,219 +1,1289 @@
 # ==========================================
-#                  SPORTS
-# ==========================================
-UNITE 8 SPORTS 1 HD | Sports | https://dtil.tmsimg.com/assets/GNLZZGG00352H3S.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/95
-T-SPORTS-HD | Sports | https://i.imgur.com/2JzlorD.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/98
-T SPORTS FHD | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/99
-SONY TEN 1 HD | Sports | https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/100
-SONY TEN 2 HD | Sports | https://dtil.tmsimg.com/assets/s157592_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/101
-SONY TEN 3 HD | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/102
-SONY TEN 5 HD | Sports | https://dtil.tmsimg.com/assets/s157593_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/103
-STAR.SPORTS1.HD | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/104
-STAR.SPORTS2.HD | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/105
-STAR SPORTS 2 HD HINDI | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/106
-STAR SPORTS SL1 HD | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/107
-STAR SPORTS SL 2 HD | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/108
-STAR-SPORTS.3 | Sports | https://i.imgur.com/dbp2Mig.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/109
-EUROSPORTS.HD | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/110
-A.SPORTS.HD | Sports | https://i.imgur.com/EVJuFRs.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/111
-PTV-SPORTS-HD | Sports | https://i.imgur.com/CPm6GHA.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/112
-TNT SPORT 1 HD | Sports | https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/113
-TNT SPORTS 2 HD | Sports | https://i.imgur.com/E6pLvOV.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/114
-TNT SPORTS 3 HD | Sports | https://i.imgur.com/LFSMbpN.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/115
-TNT SPORTS 4 HD | Sports | https://i.imgur.com/Am70nWY.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/116
-WILLOW CRICKET HD | Sports | https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/117
-SKY SPORTS CRICKET HD | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/119
-SKY SPORTS GOLF HD | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1322.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/120
-BEIN SPORTS 1 ENG | Sports | https://i.imgur.com/Vtk2cGI.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/123
-BEIN  SPORTS 2 ENG | Sports | https://i.imgur.com/vUJZSvs.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/124
-UNITE 8 SPORTS 2 HD | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/154
-GEO SUPER SPORTS | Sports |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/76.m3u8
-SKY SPORTS PRIMIER LEAGUE | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1303.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/90.m3u8
-STAR SPORTS 1 HD HINDI | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/193
-BEIN SPORTS HD USA | Sports | https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bein-sports-us.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/88.m3u8
-STAR SPORTS HINDI 2 HD | Sports |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/69.m3u8
-WILLOW CRICKET 2 HD | Sports |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/96.m3u8
-SSC SPORTS 1 HD | Sports |  | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=105&name=SSC%20SPORTS
-T SPORTS FULL HD | Sports | https://i.imgur.com/2JzlorD.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/99
-SONY TEN 4 HD | Sports | http://172.19.178.178/tv/img/sonysportsten4.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SONY.SPORTS.4/index.m3u8
+
+#                 BANGLADESH
 
 # ==========================================
-#                BANGLADESH
-# ==========================================
-BTV NATIONAL HD | Bangla | https://i.imgur.com/5OE2FDt.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/45
-ATN.BANGLA.HD | Bangla | https://i.imgur.com/K1HmMRz.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ATN.BANGLA.HD/index.m3u8
-CHANNEL.I.HD | Bangla | https://i.imgur.com/X0JJlOX.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/CHANNEL.I.HD/index.m3u8
-EKUSHEY TV | Bangla | https://i.imgur.com/lRpkGHj.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/49
-NTV.HD | Bangla | https://i.imgur.com/t59sqk1.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/NTV.HD/index.m3u8
-RTV HD | Bangla | https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rtvat.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/51
-BOISHAKHI TV HD | Bangla | https://i.imgur.com/gxL05Y4.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/52
-BANGLA.VISION.HD | Bangla | https://i.imgur.com/nCWgp38.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/53
-DESH TV | Bangla | https://i.imgur.com/ItrZok1.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/54
-MYTV HD | Bangla | https://i.imgur.com/475qK5T.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/55
-MOHONA TV HD | Bangla | https://i.imgur.com/E6doEWH.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/57
-SOMOY.TV.HD | Bangla |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/10.m3u8
-INDEPENDENT.TV | Bangla | https://i.imgur.com/POXFhGN.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/59
-CHANNEL.24.HD | Bangla | https://i.imgur.com/4JLkaF7.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/60
-GAZI.TV.HD | Bangla | https://i.imgur.com/2Lzhiq6.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/61
-EKATTOR.TV.HD | Bangla | https://i.imgur.com/zoLwwUK.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/EKATTOR.TV.HD/index.m3u8
-ASIAN TV HD | Bangla | https://i.imgur.com/k2adSjA.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/63
-SATV HD | Bangla | https://i.imgur.com/tL9kxxB.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/64
-JAMUNA.TV | Bangla | https://www.jamuna.tv/uploads/settings/jtv-logo-whitelogo-1-1754573204.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/JAMUNA.TV/index.m3u8
-DEEPTOTV.HD | Bangla | https://i.imgur.com/F62GUqS.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/66
-DBC.NEWS.HD | Bangla | https://i.imgur.com/Qbt6q4z.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/DBC.NEWS.HD/index.m3u8
-NEWS24 HD | Bangla | https://i.imgur.com/eG33jue.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/68
-BANGLA.TV.HD | Bangla | https://i.imgur.com/DLGjTfI.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/69
-DURONTO TV HD | Bangla | https://i.imgur.com/gXsddRK.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/70
-NAGORIK.TV.HD | Bangla | https://i.imgur.com/aRDvQpl.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/71
-ANANDA TV | Bangla | https://i.imgur.com/jkbo7Qe.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/72
-EKHON TV | Bangla | https://i.imgur.com/tRrDh6z.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/73
-STAR.JALSHA.HD | Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/4452/1782290464452-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/75
-ZEE.BANGLA.HD | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG0022T6DC.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ZEE.BANGLA.HD/index.m3u8
-COLORS.BANGLA.HD | Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8049/1782291598049-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/77
-SUN.BANGLA.HD | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002Z0506.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/79
-ENTER10.BANGLA | Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/80
-SANGEET BANGLA | Bangla | https://dtil.tmsimg.com/assets/GNLZZGG00211H7T.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/164
-R.TV BANGLA NEWS | Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/173
-Green TV Pakistan | Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/196
-IQRABANGLA | Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/197
-CHANNEL 1 | Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/201
-STAR NEWS HD | Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/203
-9XM JALWA | Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/205
-JALWA | Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/207
-AKASH BANGLA | Bangla |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/42.m3u8
+
+Ananda TV (S1) | Bangla | https://i.imgur.com/jkbo7Qe.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/72
+
+Ananda TV (S2) | Bangla | https://i.imgur.com/jkbo7Qe.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/31.m3u8
+
+Ananda TV (S3) | Bangla | https://i.imgur.com/jkbo7Qe.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9577214105&name=Ananda%20TV&ext=.m3u8
+
+Asian TV HD (S1) | Bangla | https://i.imgur.com/k2adSjA.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/63
+
+Asian TV HD (S2) | Bangla | https://i.imgur.com/k2adSjA.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/24.m3u8
+
+Asian TV HD (S3) | Bangla | https://i.imgur.com/k2adSjA.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9374237668&name=Asian&ext=.m3u8
+
+Asian TV HD (S4) | Bangla | https://i.imgur.com/k2adSjA.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=122&name=Asiah%20Tv
+
+ATN Bangla HD (S1) | Bangla | https://i.imgur.com/K1HmMRz.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/46
+
+ATN Bangla HD (S2) | Bangla | https://i.imgur.com/K1HmMRz.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/4.m3u8
+
+ATN Bangla HD (S3) | Bangla | https://i.imgur.com/K1HmMRz.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ATN.BANGLA.HD/index.m3u8
+
+ATN Bangla HD (S4) | Bangla | https://i.imgur.com/K1HmMRz.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6833172631&name=ATN%20Bangla&ext=.m3u8
+
+ATN Bangla HD (S5) | Bangla | https://i.imgur.com/K1HmMRz.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=80&name=ATN%20BANGLA
+
+ATN News HD (S1) | Bangla | https://i.imgur.com/QenemOL.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/56
+
+ATN News HD (S2) | Bangla | https://i.imgur.com/QenemOL.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/9.m3u8
+
+ATN News HD (S3) | Bangla | https://i.imgur.com/QenemOL.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ATN.NEWS.HD/index.m3u8
+
+ATN News HD (S4) | Bangla | https://i.imgur.com/QenemOL.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=7129972994&name=ATN%20News&ext=.m3u8
+
+ATN News HD (S5) | Bangla | https://i.imgur.com/QenemOL.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=95&name=ATN%20NEWS
+
+Bangla TV HD (S1) | Bangla | https://i.imgur.com/DLGjTfI.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/69
+
+Bangla TV HD (S2) | Bangla | https://i.imgur.com/DLGjTfI.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/28.m3u8
+
+Bangla TV HD (S3) | Bangla | https://i.imgur.com/DLGjTfI.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/BANGLA.TV.HD/index.m3u8
+
+Bangla TV HD (S4) | Bangla | https://i.imgur.com/DLGjTfI.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=7921091436&name=Bangla%20TV&ext=.m3u8
+
+Banglavision HD (S1) | Bangla | https://i.imgur.com/nCWgp38.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/53
+
+Banglavision HD (S2) | Bangla | https://i.imgur.com/nCWgp38.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/19.m3u8
+
+Banglavision HD (S3) | Bangla | https://i.imgur.com/nCWgp38.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/BANGLA.VISION.HD/index.m3u8
+
+Banglavision HD (S4) | Bangla | https://i.imgur.com/nCWgp38.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=5809502948&name=Bangla%20Vision&ext=.m3u8
+
+Bijoy TV HD (S1) | Bangla | https://i.imgur.com/Faetm0C.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/176
+
+Bijoy TV HD (S2) | Bangla | https://i.imgur.com/Faetm0C.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/BIJOY.TV.HD/index.m3u8
+
+Bijoy TV HD (S3) | Bangla | https://i.imgur.com/Faetm0C.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=4930408616&name=Bijoy%20TV&ext=.m3u8
+
+Boishakhi TV HD (S1) | Bangla | https://i.imgur.com/gxL05Y4.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/52
+
+Boishakhi TV HD (S2) | Bangla | https://i.imgur.com/gxL05Y4.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/22.m3u8
+
+Boishakhi TV HD (S3) | Bangla | https://i.imgur.com/gxL05Y4.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/BOISAKHI.TV.HD/index.m3u8
+
+Boishakhi TV HD (S4) | Bangla | https://i.imgur.com/gxL05Y4.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=1115846908&name=Boishakhi%20TV&ext=.m3u8
+
+BTV National HD (S1) | Bangla | https://i.imgur.com/5OE2FDt.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/45
+
+BTV National HD (S2) | Bangla | https://i.imgur.com/5OE2FDt.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/1.m3u8
+
+BTV National HD (S3) | Bangla | https://i.imgur.com/5OE2FDt.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/BTV.HD/index.m3u8
+
+BTV National HD (S4) | Bangla | https://i.imgur.com/5OE2FDt.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6514190701&name=BTV&ext=.m3u8
+
+BTV National HD (S5) | Bangla | https://i.imgur.com/5OE2FDt.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=109&name=BTV.HD
+
+BTV News HD (S1) | Bangla | https://www.btvlive.gov.bd/_next/image?url=https%3A%2F%2Fd38ll44lbmt52p.cloudfront.net%2Fcms%2Fchannel_poster%2F1735648543857_Poster.jpg&w=3840&q=75 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/177
+
+BTV News HD (S2) | Bangla | https://www.btvlive.gov.bd/_next/image?url=https%3A%2F%2Fd38ll44lbmt52p.cloudfront.net%2Fcms%2Fchannel_poster%2F1735648543857_Poster.jpg&w=3840&q=75 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/2.m3u8
+
+BTV News HD (S3) | Bangla | https://www.btvlive.gov.bd/_next/image?url=https%3A%2F%2Fd38ll44lbmt52p.cloudfront.net%2Fcms%2Fchannel_poster%2F1735648543857_Poster.jpg&w=3840&q=75 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9799770931&name=BTV%20News&ext=.m3u8
+
+Channel 1 | Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/201
+
+Channel 9 HD (S1) | Bangla | https://www.nineforbrands.com.au/wp-content/uploads/2025/06/9_BLUE.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/172
+
+Channel 9 HD (S2) | Bangla | https://www.nineforbrands.com.au/wp-content/uploads/2025/06/9_BLUE.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/32.m3u8
+
+Channel 9 HD (S3) | Bangla | https://www.nineforbrands.com.au/wp-content/uploads/2025/06/9_BLUE.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=2592827905&name=Channel%209&ext=.m3u8
+
+Channel 24 HD (S1) | Bangla | https://i.imgur.com/4JLkaF7.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/60
+
+Channel 24 HD (S2) | Bangla | https://i.imgur.com/4JLkaF7.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/13.m3u8
+
+Channel 24 HD (S3) | Bangla | https://i.imgur.com/4JLkaF7.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/CHANNEL.24.HD/index.m3u8
+
+Channel 24 HD (S4) | Bangla | https://i.imgur.com/4JLkaF7.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9329637908&name=Channel%2024&ext=.m3u8
+
+Channel 24 HD (S5) | Bangla | https://i.imgur.com/4JLkaF7.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=82&name=CHANNEL%2024
+
+Channel i HD (S1) | Bangla | https://i.imgur.com/X0JJlOX.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/48
+
+Channel i HD (S2) | Bangla | https://i.imgur.com/X0JJlOX.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/5.m3u8
+
+Channel i HD (S3) | Bangla | https://i.imgur.com/X0JJlOX.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/CHANNEL.I.HD/index.m3u8
+
+Channel i HD (S4) | Bangla | https://i.imgur.com/X0JJlOX.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=8189882970&name=Channel%20I&ext=.m3u8
+
+Channel i HD (S5) | Bangla | https://i.imgur.com/X0JJlOX.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=81&name=CHANNEL%20I
+
+Channel S (S1) | Bangla | https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/183
+
+Channel S (S2) | Bangla | https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/160.m3u8
+
+DBC News HD (S1) | Bangla | https://i.imgur.com/Qbt6q4z.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/67
+
+DBC News HD (S2) | Bangla | https://i.imgur.com/Qbt6q4z.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/14.m3u8
+
+DBC News HD (S3) | Bangla | https://i.imgur.com/Qbt6q4z.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/DBC.NEWS.HD/index.m3u8
+
+DBC News HD (S4) | Bangla | https://i.imgur.com/Qbt6q4z.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=8082008732&name=DBC&ext=.m3u8
+
+DBC News HD (S5) | Bangla | https://i.imgur.com/Qbt6q4z.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=113&name=DBC%20NEWS
+
+Deepto TV HD (S1) | Bangla | https://i.imgur.com/F62GUqS.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/66
+
+Deepto TV HD (S2) | Bangla | https://i.imgur.com/F62GUqS.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/25.m3u8
+
+Deepto TV HD (S3) | Bangla | https://i.imgur.com/F62GUqS.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/DEEPTOTV.HD/index.m3u8
+
+Deepto TV HD (S4) | Bangla | https://i.imgur.com/F62GUqS.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6628112210&name=Deepto&ext=.m3u8
+
+Desh TV (S1) | Bangla | https://i.imgur.com/ItrZok1.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/54
+
+Desh TV (S2) | Bangla | https://i.imgur.com/ItrZok1.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/20.m3u8
+
+Desh TV (S3) | Bangla | https://i.imgur.com/ItrZok1.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=4694903759&name=Desh%20TV&ext=.m3u8
+
+Duronto TV HD (S1) | Bangla | https://i.imgur.com/gXsddRK.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/70
+
+Duronto TV HD (S2) | Bangla | https://i.imgur.com/gXsddRK.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/30.m3u8
+
+Duronto TV HD (S3) | Bangla | https://i.imgur.com/gXsddRK.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/DURANTA.TV.HD/index.m3u8
+
+Duronto TV HD (S4) | Bangla | https://i.imgur.com/gXsddRK.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=7637878808&name=Duronto&ext=.m3u8
+
+Duronto TV HD (S5) | Bangla | https://i.imgur.com/gXsddRK.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=68&name=DURANTA%20TV
+
+Ekattor TV HD (S1) | Bangla | https://i.imgur.com/zoLwwUK.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/62
+
+Ekattor TV HD (S2) | Bangla | https://i.imgur.com/zoLwwUK.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/16.m3u8
+
+Ekattor TV HD (S3) | Bangla | https://i.imgur.com/zoLwwUK.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/EKATTOR.TV.HD/index.m3u8
+
+Ekattor TV HD (S4) | Bangla | https://i.imgur.com/zoLwwUK.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=2517623121&name=71&ext=.m3u8
+
+Ekattor TV HD (S5) | Bangla | https://i.imgur.com/zoLwwUK.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=114&name=Ekattor%20Tv
+
+Ekhon TV (S1) | Bangla | https://i.imgur.com/tRrDh6z.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/73
+
+Ekhon TV (S2) | Bangla | https://i.imgur.com/tRrDh6z.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/17.m3u8
+
+Ekhon TV (S3) | Bangla | https://i.imgur.com/tRrDh6z.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/EAKHON.TV.HD/index.m3u8
+
+Ekhon TV (S4) | Bangla | https://i.imgur.com/tRrDh6z.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=8438671991&name=Ekhon&ext=.m3u8
+
+Ekushey TV (S1) | Bangla | https://i.imgur.com/lRpkGHj.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/49
+
+Ekushey TV (S2) | Bangla | https://i.imgur.com/lRpkGHj.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/6.m3u8
+
+Ekushey TV (S3) | Bangla | https://i.imgur.com/lRpkGHj.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ETV.BANGLA.HD/index.m3u8
+
+Gazi TV HD (S1) | Bangla | https://i.imgur.com/2Lzhiq6.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/61
+
+Gazi TV HD (S2) | Bangla | https://i.imgur.com/2Lzhiq6.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/23.m3u8
+
+Gazi TV HD (S3) | Bangla | https://i.imgur.com/2Lzhiq6.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/GAZI.TV.HD/index.m3u8
+
+Gazi TV HD (S4) | Bangla | https://i.imgur.com/2Lzhiq6.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=56&name=GTV
+
+Global TV (S1) | Bangla | https://i.imgur.com/z6srIMD.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/187
+
+Global TV (S2) | Bangla | https://i.imgur.com/z6srIMD.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=124&name=Global%20Tv
+
+Independent TV (S1) | Bangla | https://i.imgur.com/POXFhGN.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/59
+
+Independent TV (S2) | Bangla | https://i.imgur.com/POXFhGN.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/12.m3u8
+
+Independent TV (S3) | Bangla | https://i.imgur.com/POXFhGN.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/INDEPENDENT.TV/index.m3u8
+
+Independent TV (S4) | Bangla | https://i.imgur.com/POXFhGN.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=1773608890&name=Independent&ext=.m3u8
+
+Independent TV (S5) | Bangla | https://i.imgur.com/POXFhGN.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=77&name=INDEPENDENT%20TV
+
+Jamuna TV (S1) | Bangla | https://www.jamuna.tv/uploads/settings/jtv-logo-whitelogo-1-1754573204.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/65
+
+Jamuna TV (S2) | Bangla | https://www.jamuna.tv/uploads/settings/jtv-logo-whitelogo-1-1754573204.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/11.m3u8
+
+Jamuna TV (S3) | Bangla | https://www.jamuna.tv/uploads/settings/jtv-logo-whitelogo-1-1754573204.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/JAMUNA.TV/index.m3u8
+
+Jamuna TV (S4) | Bangla | https://www.jamuna.tv/uploads/settings/jtv-logo-whitelogo-1-1754573204.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=7125722056&name=Jamuna%20TV&ext=.m3u8
+
+Jamuna TV (S5) | Bangla | https://www.jamuna.tv/uploads/settings/jtv-logo-whitelogo-1-1754573204.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=76&name=JAMUNA%20TV
+
+Maasranga TV HD (S1) | Bangla | https://i.imgur.com/uVZJMed.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/74
+
+Maasranga TV HD (S2) | Bangla | https://i.imgur.com/uVZJMed.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/26.m3u8
+
+Maasranga TV HD (S3) | Bangla | https://i.imgur.com/uVZJMed.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/MASRANGA.TV.HD/index.m3u8
+
+Maasranga TV HD (S4) | Bangla | https://i.imgur.com/uVZJMed.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=78&name=MAASRANGA%20HD
+
+Mohona TV HD (S1) | Bangla | https://i.imgur.com/E6doEWH.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/57
+
+Mohona TV HD (S2) | Bangla | https://i.imgur.com/E6doEWH.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/27.m3u8
+
+My TV HD (S1) | Bangla | https://i.imgur.com/475qK5T.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/55
+
+My TV HD (S2) | Bangla | https://i.imgur.com/475qK5T.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/21.m3u8
+
+Nagorik TV HD (S1) | Bangla | https://i.imgur.com/aRDvQpl.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/71
+
+Nagorik TV HD (S2) | Bangla | https://i.imgur.com/aRDvQpl.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/29.m3u8
+
+Nagorik TV HD (S3) | Bangla | https://i.imgur.com/aRDvQpl.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/NAGORIK.TV.HD/index.m3u8
+
+Nagorik TV HD (S4) | Bangla | https://i.imgur.com/aRDvQpl.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=54&name=NAGORIK
+
+News24 HD (S1) | Bangla | https://i.imgur.com/eG33jue.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/68
+
+News24 HD (S2) | Bangla | https://i.imgur.com/eG33jue.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/15.m3u8
+
+News24 HD (S3) | Bangla | https://i.imgur.com/eG33jue.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6312454283&name=News%2024&ext=.m3u8
+
+News24 HD (S4) | Bangla | https://i.imgur.com/eG33jue.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=116&name=NEWS.24.HD
+
+Nexus TV HD | Bangla | https://i.imgur.com/XcJZKg4.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/188
+
+NTV HD (S1) | Bangla | https://i.imgur.com/t59sqk1.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/50
+
+NTV HD (S2) | Bangla | https://i.imgur.com/t59sqk1.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/7.m3u8
+
+NTV HD (S3) | Bangla | https://i.imgur.com/t59sqk1.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/NTV.HD/index.m3u8
+
+RTV HD (S1) | Bangla | https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rtvat.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/51
+
+RTV HD (S2) | Bangla | https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rtvat.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/8.m3u8
+
+SA TV HD (S1) | Bangla | https://i.imgur.com/tL9kxxB.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/64
+
+SA TV HD (S2) | Bangla | https://i.imgur.com/tL9kxxB.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/18.m3u8
+
+Sangsad TV HD | Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/194
+
+Somoy TV HD (S1) | Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/58
+
+Somoy TV HD (S2) | Bangla |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/10.m3u8
+
+Somoy TV HD (S3) | Bangla |  | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SOMOY.TV.HD/index.m3u8
+
+Somoy TV HD (S4) | Bangla |  | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9267368686&name=Somoy%20TV&ext=.m3u8
+
+Somoy TV HD (S5) | Bangla |  | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=79&name=SOMOY%20TV
+
+Star News HD | Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/203
+
+
 
 # ==========================================
-#                   NEWS
-# ==========================================
-ATN.NEWS.HD | News | https://i.imgur.com/QenemOL.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ATN.NEWS.HD/index.m3u8
-24 GHANTA | News |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/125
-ABP NEWS | News | https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/126
-GEO.NEWS.HD | News | https://i.imgur.com/Op4EsaB.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/127
-ARY NEWS ASIA | News | https://i.imgur.com/R4KtTbJ.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/128
-AL JAZEERA NEWS | News |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/129
-BBC WORLD | News | https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/130
-CGTN NEWS | News | https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Estrella_TV_Logo_2020.png/500px-Estrella_TV_Logo_2020.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/132
-BTV NEWS HD | News | https://www.btvlive.gov.bd/_next/image?url=https%3A%2F%2Fd38ll44lbmt52p.cloudfront.net%2Fcms%2Fchannel_poster%2F1735648543857_Poster.jpg&w=3840&q=75 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/177
-NDTV 24x7 | News | https://dtil.tmsimg.com/assets/s154895_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/181
-ZEE NEWS | News | https://dtil.tmsimg.com/assets/GNLZZGG0023VWYC.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/189
+
+#                 RELIGIOUS
 
 # ==========================================
-#              ENTERTAINMENT
+
+Iqra Bangla | Religious |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/197
+
+Islam Channel Bangla | Religious | http://172.19.178.178/tv/img/islamchannelbangla.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=4952610274&name=Islam%20Channel%20Bangla&ext=.m3u8
+
+Madani TV HD (S1) | Religious | https://i.imgur.com/8aonQ0v.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/186
+
+Madani TV HD (S2) | Religious | https://i.imgur.com/8aonQ0v.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/MADANI.TV.HD/index.m3u8
+
+Madani TV HD (S3) | Religious | https://i.imgur.com/8aonQ0v.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=7398526366&name=Madani%20Channel%20Bangla&ext=.m3u8
+
+Madani TV HD (S4) | Religious | https://i.imgur.com/8aonQ0v.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=83&name=MADANI%20TV%20HD
+
+Peace TV Bangla HD (S1) | Religious | https://i.imgur.com/1ztVXUi.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/168
+
+Peace TV Bangla HD (S2) | Religious | https://i.imgur.com/1ztVXUi.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/157.m3u8
+
+Peace TV Bangla HD (S3) | Religious | https://i.imgur.com/1ztVXUi.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/PEACE.TV.BANGLA.HD/index.m3u8
+
+Peace TV Bangla HD (S4) | Religious | https://i.imgur.com/1ztVXUi.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6713293530&name=Peace%20TV%20Bangla&ext=.m3u8
+
+Peace TV Bangla HD (S5) | Religious | https://i.imgur.com/1ztVXUi.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=86&name=PEACE%20TV%20BANGLA
+
+Saudi Quran (S1) | Religious |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/169
+
+Saudi Quran (S2) | Religious |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/158.m3u8
+
+Saudi Sunnah (S1) | Religious |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/170
+
+Saudi Sunnah (S2) | Religious |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/159.m3u8
+
+
+
 # ==========================================
-MAASRANGA TV HD | Entertainment | https://i.imgur.com/uVZJMed.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/74
-SONY ATTH | Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002YP08L.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/78
-KHUSHBOO | Entertainment |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/81
-STAR.PLUS.HD | Entertainment | https://i.imgur.com/11PVpHQ.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/84
-SONY HD | Entertainment |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/85
-ZEE.TV.HD | Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002FYLVC.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/86
-COLORS.HD | Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/108/1782291760108-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/87
-STAR.BHARAT.HD | Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8704/1782288318704-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/88
-&TV HD | Entertainment | https://i.imgur.com/bSz7T5j.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/50.m3u8
-ARY DIGITAL HD | Entertainment | https://i.ibb.co/DqxCNMW/ARY-DIGITAL.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/51.m3u8
-NBC GOLF HD | Entertainment |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/121
-CNN INTERNATIONAL | Entertainment | https://i.imgur.com/dfxefQw.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/131
-DW ENGLISH HD | Entertainment |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/133
-HISTORY TV HD | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/500px-History_Logo.svg.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/140
-CARTOON NETWORK HD | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/142
-CARTOON NETWORK SD | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/145
-DISCOVERY KIDS | Entertainment | https://i.imgur.com/2JPtmZR.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/134.m3u8
-COLORS INFINITY HD | Entertainment | https://dtil.tmsimg.com/assets/s158150_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/155
-MN+ HD | Entertainment |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/158
-& PRIVE HD | Entertainment |  | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/AND.PRIVE.HD/index.m3u8
-9XM | Entertainment | https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/165
-MTV INDIA HD | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/167
-CHANNEL 9 HD | Entertainment | https://www.nineforbrands.com.au/wp-content/uploads/2025/06/9_BLUE.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/172
-SONY SAB HD | Entertainment | https://jiotvimages.cdn.jio.com/dare_images/images/channel/70954ffc9bae055e09e48393b47570ea.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/174
-BIJOY.TV.HD | Entertainment | https://i.imgur.com/Faetm0C.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/176
-SAMAA TV | Entertainment | https://i.imgur.com/r3U4A1P.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/107.m3u8
-HUM TV HD | Entertainment | https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/179
-AAJ TAK | Entertainment | https://i.imgur.com/JYLmXy4.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/180
-NDTV INDIA | Entertainment | https://dtil.tmsimg.com/assets/s157588_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/182
-CHANNEL S | Entertainment | https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/183
-DISCOVERY SCIENCE | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/184
-ID DISCOVERY | Entertainment | https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/185
-GLOBAL TV | Entertainment | https://i.imgur.com/z6srIMD.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/187
-NEXUS TV HD | Entertainment | https://i.imgur.com/XcJZKg4.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/188
-MUSIC INDIA | Entertainment | http://redforce.live/assets/images/Music%20India1750867544.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=118&name=Music%20India
-ZOOM | Entertainment | http://172.19.178.178/tv/img/zoom.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/208
-&FLIX HD | Entertainment | https://i.imgur.com/N1d23J3.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/AND.FLIX.HD/index.m3u8
-MASTIII | Entertainment | https://i.imgur.com/lxgXHx4.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/154.m3u8
-ZEE CAFE HD | Entertainment | http://redforce.live/assets/images/ZEE%20CAFE%20HD1745040102.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ZEE.CAFE.HD/index.m3u8
-AXN HD | Entertainment | http://172.19.178.178/tv/img/axn.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/AXN.HD/index.m3u8
-LOTUS TV | Entertainment | http://172.19.178.178/tv/img/lotus.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/Lotus.TV.HD/index.m3u8
-ZING | Entertainment | http://172.19.178.178/tv/img/zing.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ZING.MUSIC/index.m3u8
+
+#               KOLKATA BANGLA
+
+# ==========================================
+
+Aakash Aath | Kolkata Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/175
+
+Akash Bangla | Kolkata Bangla |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/42.m3u8
+
+Colors Bangla Cinema (S1) | Kolkata Bangla | http://172.19.178.178/tv/img/colorsbanglacinema.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/COLORS.BANGLA.CINEMA/index.m3u8
+
+Colors Bangla Cinema (S2) | Kolkata Bangla | http://172.19.178.178/tv/img/colorsbanglacinema.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=5045437126&name=Colors%20Bangla%20Cinema&ext=.m3u8
+
+Colors Bangla Cinema (S3) | Kolkata Bangla | http://172.19.178.178/tv/img/colorsbanglacinema.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=47&name=COLORS%20BANGLA%20CINEMA
+
+Colors Bangla HD (S1) | Kolkata Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8049/1782291598049-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/77
+
+Colors Bangla HD (S2) | Kolkata Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8049/1782291598049-h.jpg | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/35.m3u8
+
+Colors Bangla HD (S3) | Kolkata Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8049/1782291598049-h.jpg | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/COLORS.BANGLA.HD/index.m3u8
+
+Colors Bangla HD (S4) | Kolkata Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8049/1782291598049-h.jpg | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=2624520336&name=Colors%20Bangla&ext=.m3u8
+
+Colors Bangla HD (S5) | Kolkata Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8049/1782291598049-h.jpg | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=12&name=COLORS%20BANGLA%20HD
+
+Enterr10 Bangla (S1) | Kolkata Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/80
+
+Enterr10 Bangla (S2) | Kolkata Bangla |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/40.m3u8
+
+Enterr10 Bangla (S3) | Kolkata Bangla |  | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ENTER10.BANGLA/index.m3u8
+
+Enterr10 Bangla (S4) | Kolkata Bangla |  | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=2970398058&name=Enterr10%20Bangla&ext=.m3u8
+
+Enterr10 Bangla (S5) | Kolkata Bangla |  | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=84&name=ENTERR%2010
+
+Jalsha Movies HD (S1) | Kolkata Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1445/1782291521445-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/82
+
+Jalsha Movies HD (S2) | Kolkata Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1445/1782291521445-h.jpg | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/37.m3u8
+
+Jalsha Movies HD (S3) | Kolkata Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1445/1782291521445-h.jpg | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/JALSHA.MOVIES.HD/index.m3u8
+
+Jalsha Movies HD (S4) | Kolkata Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1445/1782291521445-h.jpg | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=2903270120&name=Jalsha%20Movies&ext=.m3u8
+
+Jalsha Movies HD (S5) | Kolkata Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1445/1782291521445-h.jpg | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=19&name=JALSHA%20MOVIES%20HD
+
+Khushboo Bangla (S1) | Kolkata Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/81
+
+Khushboo Bangla (S2) | Kolkata Bangla |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/41.m3u8
+
+Republic Bangla News (S1) | Kolkata Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/173
+
+Republic Bangla News (S2) | Kolkata Bangla |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/101.m3u8
+
+Sangeet Bangla (S1) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG00211H7T.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/164
+
+Sangeet Bangla (S2) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG00211H7T.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/152.m3u8
+
+Sangeet Bangla (S3) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG00211H7T.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=3507495952&name=Sangeet%20Bangla&ext=.m3u8
+
+Sangeet Bangla (S4) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG00211H7T.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=120&name=Sangeet%20Bangla
+
+Sony Aath (S1) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002YP08L.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/78
+
+Sony Aath (S2) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002YP08L.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/38.m3u8
+
+Sony Aath (S3) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002YP08L.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SONY.AAT/index.m3u8
+
+Sony Aath (S4) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002YP08L.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=2404302961&name=Sony%20Aath&ext=.m3u8
+
+Sony Aath (S5) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002YP08L.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=44&name=SONY%20AAT
+
+Star Jalsha HD (S1) | Kolkata Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/4452/1782290464452-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/75
+
+Star Jalsha HD (S2) | Kolkata Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/4452/1782290464452-h.jpg | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/33.m3u8
+
+Star Jalsha HD (S3) | Kolkata Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/4452/1782290464452-h.jpg | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/STAR.JALSHA.HD/index.m3u8
+
+Star Jalsha HD (S4) | Kolkata Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/4452/1782290464452-h.jpg | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=2845849865&name=Star%20Jalsha&ext=.m3u8
+
+Star Jalsha HD (S5) | Kolkata Bangla | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/4452/1782290464452-h.jpg | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=18&name=STAR%20JALSHA%20HD
+
+Sun Bangla HD (S1) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002Z0506.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/79
+
+Sun Bangla HD (S2) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002Z0506.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/36.m3u8
+
+Sun Bangla HD (S3) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002Z0506.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SUN.BANGLA.HD/index.m3u8
+
+Sun Bangla HD (S4) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002Z0506.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=2015186956&name=Sun%20Bangla&ext=.m3u8
+
+Sun Bangla HD (S5) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG002Z0506.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=17&name=SUN%20BANGLA%20HD
+
+Zee 24 Ghanta (S1) | Kolkata Bangla |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/125
+
+Zee 24 Ghanta (S2) | Kolkata Bangla |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/100.m3u8
+
+Zee Bangla Cinema (S1) | Kolkata Bangla | https://i.imgur.com/1nPtakc.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/83
+
+Zee Bangla Cinema (S2) | Kolkata Bangla | https://i.imgur.com/1nPtakc.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/39.m3u8
+
+Zee Bangla Cinema (S3) | Kolkata Bangla | https://i.imgur.com/1nPtakc.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ZEE.BANGLA.CINEMA/index.m3u8
+
+Zee Bangla Cinema (S4) | Kolkata Bangla | https://i.imgur.com/1nPtakc.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9228664531&name=Zee%20Bangla%20Cinema&ext=.m3u8
+
+Zee Bangla Cinema (S5) | Kolkata Bangla | https://i.imgur.com/1nPtakc.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=43&name=ZEE%20BANGLA%20CINEMA
+
+Zee Bangla HD (S1) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG0022T6DC.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/76
+
+Zee Bangla HD (S2) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG0022T6DC.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/34.m3u8
+
+Zee Bangla HD (S3) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG0022T6DC.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ZEE.BANGLA.HD/index.m3u8
+
+Zee Bangla HD (S4) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG0022T6DC.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=8159598097&name=Zee%20Bangla&ext=.m3u8
+
+Zee Bangla HD (S5) | Kolkata Bangla | https://dtil.tmsimg.com/assets/GNLZZGG0022T6DC.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=14&name=ZEE%20BANGLA%20HD
+
+
+
+# ==========================================
+
+#            HINDI ENTERTAINMENT
+
+# ==========================================
+
+&TV HD (S1) | Hindi Entertainment | https://i.imgur.com/bSz7T5j.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/89
+
+&TV HD (S2) | Hindi Entertainment | https://i.imgur.com/bSz7T5j.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/50.m3u8
+
+&TV HD (S3) | Hindi Entertainment | https://i.imgur.com/bSz7T5j.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=5744143832&name=%26%20TV&ext=.m3u8
+
+Colors HD (S1) | Hindi Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/108/1782291760108-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/87
+
+Colors HD (S2) | Hindi Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/108/1782291760108-h.jpg | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/46.m3u8
+
+Colors HD (S3) | Hindi Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/108/1782291760108-h.jpg | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/COLORS.HD/index.m3u8
+
+Colors HD (S4) | Hindi Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/108/1782291760108-h.jpg | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6306529645&name=Colors&ext=.m3u8
+
+Colors HD (S5) | Hindi Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/108/1782291760108-h.jpg | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=4&name=COLORS%20HD
+
+Sony Entertainment Television HD (S1) | Hindi Entertainment |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/85
+
+Sony Entertainment Television HD (S2) | Hindi Entertainment |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/44.m3u8
+
+Sony Entertainment Television HD (S3) | Hindi Entertainment |  | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SONY.ENT.HD/index.m3u8
+
+Sony Entertainment Television HD (S4) | Hindi Entertainment |  | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=1294329979&name=Sony%20Entertainment%20Television&ext=.m3u8
+
+Sony Entertainment Television HD (S5) | Hindi Entertainment |  | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=11&name=SONY%20ENT%20HD
+
+Sony SAB HD (S1) | Hindi Entertainment | https://jiotvimages.cdn.jio.com/dare_images/images/channel/70954ffc9bae055e09e48393b47570ea.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/174
+
+Sony SAB HD (S2) | Hindi Entertainment | https://jiotvimages.cdn.jio.com/dare_images/images/channel/70954ffc9bae055e09e48393b47570ea.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/47.m3u8
+
+Star Bharat HD (S1) | Hindi Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8704/1782288318704-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/88
+
+Star Bharat HD (S2) | Hindi Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8704/1782288318704-h.jpg | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/49.m3u8
+
+Star Bharat HD (S3) | Hindi Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8704/1782288318704-h.jpg | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/STAR.BHARAT.HD/index.m3u8
+
+Star Bharat HD (S4) | Hindi Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8704/1782288318704-h.jpg | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=5859387591&name=Star%20Bharat&ext=.m3u8
+
+Star Bharat HD (S5) | Hindi Entertainment | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8704/1782288318704-h.jpg | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=100&name=STAR%20BHARAT%20HD
+
+Star Plus HD (S1) | Hindi Entertainment | https://i.imgur.com/11PVpHQ.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/84
+
+Star Plus HD (S2) | Hindi Entertainment | https://i.imgur.com/11PVpHQ.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/43.m3u8
+
+Star Plus HD (S3) | Hindi Entertainment | https://i.imgur.com/11PVpHQ.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/STAR.PLUS.HD/index.m3u8
+
+Star Plus HD (S4) | Hindi Entertainment | https://i.imgur.com/11PVpHQ.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=7859238232&name=Star%20Plus&ext=.m3u8
+
+Star Plus HD (S5) | Hindi Entertainment | https://i.imgur.com/11PVpHQ.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=24&name=STAR%20PLUS%20HD
+
+Zee Anmol | Hindi Entertainment | http://172.19.178.178/tv/img/zeeanmol.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9060703016&name=Zee%20Anmol&ext=.m3u8
+
+Zee TV HD (S1) | Hindi Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002FYLVC.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/86
+
+Zee TV HD (S2) | Hindi Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002FYLVC.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/45.m3u8
+
+Zee TV HD (S3) | Hindi Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002FYLVC.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ZEE.TV.HD/index.m3u8
+
+Zee TV HD (S4) | Hindi Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002FYLVC.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6486181688&name=Zee%20TV&ext=.m3u8
+
+Zee TV HD (S5) | Hindi Entertainment | https://dtil.tmsimg.com/assets/GNLZZGG002FYLVC.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=7&name=ZEE%20TV%20HD
+
+
+
+# ==========================================
+
+#               HINDI MOVIES
+
+# ==========================================
+
+& Pictures HD (S1) | Hindi Movies |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/93
+
+& Pictures HD (S2) | Hindi Movies |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/56.m3u8
+
+& Pictures HD (S3) | Hindi Movies |  | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ANT.PICTURS.HD/index.m3u8
+
+& Pictures HD (S4) | Hindi Movies |  | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=5&name=AND%20PICTURS%20HD
+
+&Xplor HD (S1) | Hindi Movies | http://redforce.live/assets/images/AND%20XPLORE1745043080.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/XPLOR.HD/index.m3u8
+
+&Xplor HD (S2) | Hindi Movies | http://redforce.live/assets/images/AND%20XPLORE1745043080.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=61&name=AND%20XPLORE
+
+B4U Movies | Hindi Movies |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/122
+
+Colors Cineplex HD (S1) | Hindi Movies | http://redforce.live/assets/images/COLORS%20CINEPLEX%20HD1745033519.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/160
+
+Colors Cineplex HD (S2) | Hindi Movies | http://redforce.live/assets/images/COLORS%20CINEPLEX%20HD1745033519.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/58.m3u8
+
+Colors Cineplex HD (S3) | Hindi Movies | http://redforce.live/assets/images/COLORS%20CINEPLEX%20HD1745033519.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/COLORS.CINEPLEX.HD/index.m3u8
+
+Colors Cineplex HD (S4) | Hindi Movies | http://redforce.live/assets/images/COLORS%20CINEPLEX%20HD1745033519.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=10&name=COLORS%20CINEPLEX%20HD
+
+Sony MAX HD (S1) | Hindi Movies | https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/94
+
+Sony MAX HD (S2) | Hindi Movies | https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/57.m3u8
+
+Sony MAX HD (S3) | Hindi Movies | https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SONY.MAX.HD/index.m3u8
+
+Sony MAX HD (S4) | Hindi Movies | https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=21&name=SONY%20MAX%20HD
+
+Star Gold 2 HD (S1) | Hindi Movies | https://dtil.tmsimg.com/assets/s158297_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/96
+
+Star Gold 2 HD (S2) | Hindi Movies | https://dtil.tmsimg.com/assets/s158297_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/59.m3u8
+
+Star Gold 2 HD (S3) | Hindi Movies | https://dtil.tmsimg.com/assets/s158297_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/STAR.GOLD.2HD/index.m3u8
+
+Star Gold 2 HD (S4) | Hindi Movies | https://dtil.tmsimg.com/assets/s158297_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=8028541972&name=Star%20Gold%202&ext=.m3u8
+
+Star Gold 2 HD (S5) | Hindi Movies | https://dtil.tmsimg.com/assets/s158297_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=69&name=STAR%20GOLD%202%20HD
+
+Star Gold HD (S1) | Hindi Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6567/1784547656567-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/91
+
+Star Gold HD (S2) | Hindi Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6567/1784547656567-h.jpg | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/53.m3u8
+
+Star Gold HD (S3) | Hindi Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6567/1784547656567-h.jpg | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/STAR.GOLD.HD/index.m3u8
+
+Star Gold HD (S4) | Hindi Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6567/1784547656567-h.jpg | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=2330767843&name=Star%20Gold&ext=.m3u8
+
+Star Gold HD (S5) | Hindi Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6567/1784547656567-h.jpg | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=20&name=STAR%20GOLD%20HD
+
+Star Gold Select HD (S1) | Hindi Movies | https://dtil.tmsimg.com/assets/s143817_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/97
+
+Star Gold Select HD (S2) | Hindi Movies | https://dtil.tmsimg.com/assets/s143817_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/60.m3u8
+
+Star Gold Select HD (S3) | Hindi Movies | https://dtil.tmsimg.com/assets/s143817_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/STAR.GOLD.SEL.HD/index.m3u8
+
+Star Gold Select HD (S4) | Hindi Movies | https://dtil.tmsimg.com/assets/s143817_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=5002577260&name=Star%20Gold%20Select&ext=.m3u8
+
+Star Gold Select HD (S5) | Hindi Movies | https://dtil.tmsimg.com/assets/s143817_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=71&name=STAR%20GOLD%20SELECT%20HD
+
+Zee Bollywood | Hindi Movies | http://172.19.178.178/tv/img/zeebollywood.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9151424999&name=Zee%20Bollywood&ext=.m3u8
+
+Zee Cinema HD (S1) | Hindi Movies | https://dtil.tmsimg.com/assets/GNLZZGG0022HVX3.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/92
+
+Zee Cinema HD (S2) | Hindi Movies | https://dtil.tmsimg.com/assets/GNLZZGG0022HVX3.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/55.m3u8
+
+Zee Cinema HD (S3) | Hindi Movies | https://dtil.tmsimg.com/assets/GNLZZGG0022HVX3.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ZEE.CINEMA.HD/index.m3u8
+
+Zee Cinema HD (S4) | Hindi Movies | https://dtil.tmsimg.com/assets/GNLZZGG0022HVX3.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=5691560684&name=Zee%20Cinema%20HD&ext=.m3u8
+
+Zee Cinema HD (S5) | Hindi Movies | https://dtil.tmsimg.com/assets/GNLZZGG0022HVX3.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=13&name=ZEE%20CINEMA%20HD
+
+
+
+# ==========================================
+
+#                   MUSIC
+
+# ==========================================
+
+9X Jalwa (S1) | Music |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/205
+
+9X Jalwa (S2) | Music |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/207
+
+9XM (S1) | Music | https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/165
+
+9XM (S2) | Music | https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/153.m3u8
+
+9XM (S3) | Music | https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=115&name=9XM%20MUSIC
+
+B4U Music | Music |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/166
+
+Mastiii | Music | https://i.imgur.com/lxgXHx4.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/154.m3u8
+
+MTV India HD (S1) | Music | https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/167
+
+MTV India HD (S2) | Music | https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/155.m3u8
+
+MTV India HD (S3) | Music | https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=119&name=MTV%20India
+
+Music India (S1) | Music | http://redforce.live/assets/images/Music%20India1750867544.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/199
+
+Music India (S2) | Music | http://redforce.live/assets/images/Music%20India1750867544.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=118&name=Music%20India
+
+Zing (S1) | Music | http://172.19.178.178/tv/img/zing.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ZING.MUSIC/index.m3u8
+
+Zing (S2) | Music | http://172.19.178.178/tv/img/zing.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=8093837719&name=Zing&ext=.m3u8
+
+Zing (S3) | Music | http://172.19.178.178/tv/img/zing.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=53&name=ZING
+
+Zoom (S1) | Music | http://172.19.178.178/tv/img/zoom.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/208
+
+Zoom (S2) | Music | http://172.19.178.178/tv/img/zoom.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ZOOM.MUSIC/index.m3u8
+
+Zoom (S3) | Music | http://172.19.178.178/tv/img/zoom.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=4791759172&name=Zoom&ext=.m3u8
+
+Zoom (S4) | Music | http://172.19.178.178/tv/img/zoom.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=42&name=ZOOM
+
+
+
+# ==========================================
+
+#      ENGLISH MOVIES & ENTERTAINMENT
+
+# ==========================================
+
+&Flix HD (S1) | English Movies | https://i.imgur.com/N1d23J3.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/AND.FLIX.HD/index.m3u8
+
+&Flix HD (S2) | English Movies | https://i.imgur.com/N1d23J3.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=106&name=MAX%202
+
+&Prive HD (S1) | English Movies |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/161
+
+&Prive HD (S2) | English Movies |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/146.m3u8
+
+&Prive HD (S3) | English Movies |  | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/AND.PRIVE.HD/index.m3u8
+
+&Prive HD (S4) | English Movies |  | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=107&name=MAX%201
+
+AXN HD (S1) | English Movies | http://172.19.178.178/tv/img/axn.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/AXN.HD/index.m3u8
+
+AXN HD (S2) | English Movies | http://172.19.178.178/tv/img/axn.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6222271761&name=AXN&ext=.m3u8
+
+AXN HD (S3) | English Movies | http://172.19.178.178/tv/img/axn.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=97&name=AXN%20HD
+
+Colors Infinity HD (S1) | English Movies | https://dtil.tmsimg.com/assets/s158150_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/155
+
+Colors Infinity HD (S2) | English Movies | https://dtil.tmsimg.com/assets/s158150_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/140.m3u8
+
+HBO Hits HD | English Movies | https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hbo-hits-us.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/149.m3u8
+
+MN+ HD (S1) | English Movies |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/158
+
+MN+ HD (S2) | English Movies |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/143.m3u8
+
+MN+ HD (S3) | English Movies |  | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9436571052&name=MN%2B&ext=.m3u8
+
+MN+ HD (S4) | English Movies |  | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=36&name=MN%20PLUS
+
+MNX HD (S1) | English Movies | https://dtil.tmsimg.com/assets/s147570_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/163
+
+MNX HD (S2) | English Movies | https://dtil.tmsimg.com/assets/s147570_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/151.m3u8
+
+MNX HD (S3) | English Movies | https://dtil.tmsimg.com/assets/s147570_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/MNX.HD/index.m3u8
+
+MNX HD (S4) | English Movies | https://dtil.tmsimg.com/assets/s147570_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9911528458&name=MNX&ext=.m3u8
+
+MNX HD (S5) | English Movies | https://dtil.tmsimg.com/assets/s147570_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=33&name=MNX%20HD
+
+Movies Now HD (S1) | English Movies | https://dtil.tmsimg.com/assets/s147571_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/159
+
+Movies Now HD (S2) | English Movies | https://dtil.tmsimg.com/assets/s147571_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/144.m3u8
+
+Movies Now HD (S3) | English Movies | https://dtil.tmsimg.com/assets/s147571_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/MOVIES.NOW.HD/index.m3u8
+
+Movies Now HD (S4) | English Movies | https://dtil.tmsimg.com/assets/s147571_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=3445635147&name=Movies%20Now&ext=.m3u8
+
+Movies Now HD (S5) | English Movies | https://dtil.tmsimg.com/assets/s147571_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=39&name=MOVIES%20NOW%20HD
+
+Romedy Now (S1) | English Movies | https://dtil.tmsimg.com/assets/s143729_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/162
+
+Romedy Now (S2) | English Movies | https://dtil.tmsimg.com/assets/s143729_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/150.m3u8
+
+Romedy Now (S3) | English Movies | https://dtil.tmsimg.com/assets/s143729_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ROMEDY.NOW/index.m3u8
+
+Romedy Now (S4) | English Movies | https://dtil.tmsimg.com/assets/s143729_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=7165719011&name=Romedy%20Now&ext=.m3u8
+
+Romedy Now (S5) | English Movies | https://dtil.tmsimg.com/assets/s143729_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=34&name=ROMEDY%20NOW
+
+Sony PIX HD (S1) | English Movies | https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/153
+
+Sony PIX HD (S2) | English Movies | https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/137.m3u8
+
+Sony PIX HD (S3) | English Movies | https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SONY.PIX.HD/index.m3u8
+
+Sony PIX HD (S4) | English Movies | https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=7806539749&name=Sony%20Pix&ext=.m3u8
+
+Sony PIX HD (S5) | English Movies | https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=32&name=SONY%20PIX%20HD
+
+Star Movies HD (S1) | English Movies | https://dtil.tmsimg.com/assets/s143829_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/156
+
+Star Movies HD (S2) | English Movies | https://dtil.tmsimg.com/assets/s143829_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/141.m3u8
+
+Star Movies HD (S3) | English Movies | https://dtil.tmsimg.com/assets/s143829_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/STAR.MOVIES.HD/index.m3u8
+
+Star Movies HD (S4) | English Movies | https://dtil.tmsimg.com/assets/s143829_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=7779709017&name=Star%20Movies&ext=.m3u8
+
+Star Movies HD (S5) | English Movies | https://dtil.tmsimg.com/assets/s143829_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=38&name=STAR%20MOVIES%20HD
+
+Star Movies Select HD (S1) | English Movies | https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/157
+
+Star Movies Select HD (S2) | English Movies | https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/142.m3u8
+
+Star Movies Select HD (S3) | English Movies | https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/STAR.MOVIES.SEL.HD/index.m3u8
+
+Star Movies Select HD (S4) | English Movies | https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6872797888&name=Star%20Movies%20Select&ext=.m3u8
+
+Star Movies Select HD (S5) | English Movies | https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=27&name=STAR%20MOVIES%20SELECT%20HD
+
+Zee Cafe HD (S1) | English Movies | http://redforce.live/assets/images/ZEE%20CAFE%20HD1745040102.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/145.m3u8
+
+Zee Cafe HD (S2) | English Movies | http://redforce.live/assets/images/ZEE%20CAFE%20HD1745040102.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ZEE.CAFE.HD/index.m3u8
+
+Zee Cafe HD (S3) | English Movies | http://redforce.live/assets/images/ZEE%20CAFE%20HD1745040102.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=37&name=ZEE%20CAFE%20HD
+
+
+
+# ==========================================
+
+#        INTERNATIONAL ENTERTAINMENT
+
+# ==========================================
+
+ARY Digital HD (S1) | Entertainment | https://i.ibb.co/DqxCNMW/ARY-DIGITAL.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/90
+
+ARY Digital HD (S2) | Entertainment | https://i.ibb.co/DqxCNMW/ARY-DIGITAL.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/51.m3u8
+
 BET HD | Entertainment | https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bet-us.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/147.m3u8
-ZEE ANMOL | Entertainment | http://172.19.178.178/tv/img/zeeanmol.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9060703016&name=Zee%20Anmol&ext=.m3u8
-HUM MASALA | Entertainment | http://172.19.178.178/tv/img/hummasala.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6774383906&name=Hum%20Masala&ext=.m3u8
-HUM SITARAY | Entertainment | http://172.19.178.178/tv/img/humsitaray.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=7933363512&name=Hum%20Sitaray&ext=.m3u8
+
+Green TV Pakistan | Entertainment |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/196
+
+HUM Masala (S1) | Entertainment | http://172.19.178.178/tv/img/hummasala.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/HUM.MASALA.TV/index.m3u8
+
+HUM Masala (S2) | Entertainment | http://172.19.178.178/tv/img/hummasala.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6774383906&name=Hum%20Masala&ext=.m3u8
+
+HUM Sitaray | Entertainment | http://172.19.178.178/tv/img/humsitaray.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=7933363512&name=Hum%20Sitaray&ext=.m3u8
+
+Hum TV HD (S1) | Entertainment | https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/179
+
+Hum TV HD (S2) | Entertainment | https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/52.m3u8
+
+Hum TV HD (S3) | Entertainment | https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=1423027114&name=Hum%20TV&ext=.m3u8
+
+Hum TV HD (S4) | Entertainment | https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=89&name=HUM%20TV
+
+Lotus TV (S1) | Entertainment | http://172.19.178.178/tv/img/lotus.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/Lotus.TV.HD/index.m3u8
+
+Lotus TV (S2) | Entertainment | http://172.19.178.178/tv/img/lotus.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6400858744&name=Lotus&ext=.m3u8
+
+Lotus TV (S3) | Entertainment | http://172.19.178.178/tv/img/lotus.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=91&name=LOTUS%20TV
+
+
 
 # ==========================================
-#                  MOVIES
-# ==========================================
-JALSHA.MOVIES.HD | Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1445/1782291521445-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/82
-ZEE.BANGLA.CINEMA | Movies | https://i.imgur.com/1nPtakc.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/39.m3u8
-STAR.GOLD.HD | Movies | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6567/1784547656567-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/91
-ZEE.CINEMA.HD | Movies | https://dtil.tmsimg.com/assets/GNLZZGG0022HVX3.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/92
-& PICTURE HD | Movies |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/93
-SONY.MAX.HD | Movies | https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/94
-STAR GOLD 2 HD | Movies | https://dtil.tmsimg.com/assets/s158297_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/96
-STAR.GOLD.SEL.HD | Movies | https://dtil.tmsimg.com/assets/s143817_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/97
-SONY.PIX.HD | Movies | https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/153
-STAR.MOVIES.HD | Movies | https://dtil.tmsimg.com/assets/s143829_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/156
-STAR.MOVIES.SEL.HD | Movies | https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/157
-MOVIES.NOW.HD | Movies | https://dtil.tmsimg.com/assets/s147571_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/159
-ROMEDY.NOW | Movies | https://dtil.tmsimg.com/assets/s143729_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/162
-MNX.HD | Movies | https://dtil.tmsimg.com/assets/s147570_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/163
-COLORS CINEPLEX HD | Movies | http://redforce.live/assets/images/COLORS%20CINEPLEX%20HD1745033519.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/COLORS.CINEPLEX.HD/index.m3u8
-COLORS BANGLA CINEMA | Movies | http://172.19.178.178/tv/img/colorsbanglacinema.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/COLORS.BANGLA.CINEMA/index.m3u8
-HBO HITS HD | Movies | https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hbo-hits-us.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/149.m3u8
-&XPLOR HD | Movies | http://redforce.live/assets/images/AND%20XPLORE1745043080.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=61&name=AND%20XPLORE
-ZEE BOLLYWOOD | Movies | http://172.19.178.178/tv/img/zeebollywood.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9151424999&name=Zee%20Bollywood&ext=.m3u8
 
-# ==========================================
 #                   KIDS
-# ==========================================
-NICK TV HD+ | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/143
-DISNEY INT. HD | Kids | https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/144
-NICK | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/146
-SONIC | Kids | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6294/1782290926294-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/147
-POGO | Kids | https://dtil.tmsimg.com/assets/s143663_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/148
-NICK JUNIOR | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/149
-HUNGAMA | Kids |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/150
-DISNEY JUNIOR | Kids | https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/152
-DISNEY CHANNELS | Kids | https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/171
-SONY YAY | Kids | http://172.19.178.178/tv/img/sonyyay.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SONY.YAY/index.m3u8
-HUNGAMA SUPER SD | Kids |  | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SUPER.HUNGAMA/index.m3u8
-ETV BAL BHARAT | Kids | http://172.19.178.178/tv/img/etvbalbharat.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ETV.BAL.BHARAT/index.m3u8
 
 # ==========================================
-#               DOCUMENTARY
-# ==========================================
-DISCOVERY.HD | Documentary | https://i.imgur.com/bZpe8af.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/134
-NATGEO.HD | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/135
-NATGEO.WILD.HD | Documentary |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/136
-ANIMAL.PLANET.HD | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/137
-SONY.BBC.EARTH.HD | Documentary | https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/138
-TRAVELXP.HD | Documentary | https://i.imgur.com/HUWEnc5.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/139
-TLC.HD | Documentary | https://i.imgur.com/w7W9vqT.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/141
-DISCOVERY TURBO | Documentary | http://172.19.178.178/tv/img/discoveryturbo.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9848968731&name=Discovery%20Turbo&ext=.m3u8
+
+Cartoon Network HD (S1) | Kids | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/142
+
+Cartoon Network HD (S2) | Kids | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/124.m3u8
+
+Cartoon Network HD (S3) | Kids | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/CARTON.NETWORK.HD/index.m3u8
+
+Cartoon Network HD (S4) | Kids | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9437703197&name=Cartoon%20Network%20HD%2B&ext=.m3u8
+
+Cartoon Network HD (S5) | Kids | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=8&name=CARTOON%20NETWORK
+
+Cartoon Network SD (S1) | Kids | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/145
+
+Cartoon Network SD (S2) | Kids | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/127.m3u8
+
+Cartoon Network SD (S3) | Kids | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9437703197&name=Cartoon%20Network%20HD%2B&ext=.m3u8
+
+Cartoon Network SD (S4) | Kids | https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=8&name=CARTOON%20NETWORK
+
+Discovery Kids (S1) | Kids | https://i.imgur.com/2JPtmZR.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/151
+
+Discovery Kids (S2) | Kids | https://i.imgur.com/2JPtmZR.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/134.m3u8
+
+Discovery Kids (S3) | Kids | https://i.imgur.com/2JPtmZR.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=8944369190&name=Discovery%20Kids&ext=.m3u8
+
+Disney Channel (S1) | Kids | https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/171
+
+Disney Channel (S2) | Kids | https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/135.m3u8
+
+Disney Int. HD (S1) | Kids | https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/144
+
+Disney Int. HD (S2) | Kids | https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/126.m3u8
+
+Disney Junior (S1) | Kids | https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/152
+
+Disney Junior (S2) | Kids | https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/136.m3u8
+
+Disney Junior (S3) | Kids | https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=121&name=DISNEY%20JUNIAR
+
+ETV Bal Bharat (S1) | Kids | http://172.19.178.178/tv/img/etvbalbharat.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ETV.BAL.BHARAT/index.m3u8
+
+ETV Bal Bharat (S2) | Kids | http://172.19.178.178/tv/img/etvbalbharat.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=7112332526&name=ETV%20Bal%20Bharat&ext=.m3u8
+
+ETV Bal Bharat (S3) | Kids | http://172.19.178.178/tv/img/etvbalbharat.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=50&name=BAL%20BHARAT
+
+Hungama (S1) | Kids |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/150
+
+Hungama (S2) | Kids |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/133.m3u8
+
+Hungama (S3) | Kids |  | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/HUNGAMA/index.m3u8
+
+Hungama (S4) | Kids |  | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=1370646540&name=Hungama&ext=.m3u8
+
+Hungama (S5) | Kids |  | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=49&name=HUNGAMA
+
+Nick (S1) | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/146
+
+Nick (S2) | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/125.m3u8
+
+Nick (S3) | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/NICK/index.m3u8
+
+Nick (S4) | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6555613774&name=Nick&ext=.m3u8
+
+Nick (S5) | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=46&name=NICK
+
+Nick HD+ (S1) | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/143
+
+Nick HD+ (S2) | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/125.m3u8
+
+Nick HD+ (S3) | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6555613774&name=Nick&ext=.m3u8
+
+Nick HD+ (S4) | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=46&name=NICK
+
+Nick Jr. (S1) | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/149
+
+Nick Jr. (S2) | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/131.m3u8
+
+Nick Jr. (S3) | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/NICK.JR/index.m3u8
+
+Nick Jr. (S4) | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=8357475622&name=Nick%20Jr&ext=.m3u8
+
+Nick Jr. (S5) | Kids | https://i.imgur.com/E84jnP8.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=51&name=NICK%20JR
+
+Pogo (S1) | Kids | https://dtil.tmsimg.com/assets/s143663_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/148
+
+Pogo (S2) | Kids | https://dtil.tmsimg.com/assets/s143663_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/130.m3u8
+
+Pogo (S3) | Kids | https://dtil.tmsimg.com/assets/s143663_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/POGO/index.m3u8
+
+Pogo (S4) | Kids | https://dtil.tmsimg.com/assets/s143663_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=4367965219&name=Pogo&ext=.m3u8
+
+Pogo (S5) | Kids | https://dtil.tmsimg.com/assets/s143663_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=48&name=POGO
+
+Sonic (S1) | Kids | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6294/1782290926294-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/147
+
+Sonic (S2) | Kids | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6294/1782290926294-h.jpg | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/129.m3u8
+
+Sonic (S3) | Kids | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6294/1782290926294-h.jpg | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SONIC/index.m3u8
+
+Sonic (S4) | Kids | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6294/1782290926294-h.jpg | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=3785401010&name=Sonic&ext=.m3u8
+
+Sonic (S5) | Kids | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6294/1782290926294-h.jpg | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=45&name=SONIC
+
+Sony YAY (S1) | Kids | http://172.19.178.178/tv/img/sonyyay.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/204
+
+Sony YAY (S2) | Kids | http://172.19.178.178/tv/img/sonyyay.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SONY.YAY/index.m3u8
+
+Sony YAY (S3) | Kids | http://172.19.178.178/tv/img/sonyyay.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=1192954694&name=Sony%20Yay&ext=.m3u8
+
+Sony YAY (S4) | Kids | http://172.19.178.178/tv/img/sonyyay.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=93&name=SONY%20YAY
+
+Super Hungama (S1) | Kids |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/132.m3u8
+
+Super Hungama (S2) | Kids |  | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SUPER.HUNGAMA/index.m3u8
+
+Super Hungama (S3) | Kids |  | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9374073082&name=Super%20Hungama&ext=.m3u8
+
+Super Hungama (S4) | Kids |  | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=75&name=SUPER%20HUNGAMA
+
+
 
 # ==========================================
-#                RELIGIOUS
-# ==========================================
-PEACE.TV.BANGLA.HD | Religious | https://i.imgur.com/1ztVXUi.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/168
-SAUDI  QURAN | Religious |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/169
-SAUDI SUNNAH | Religious |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/170
-MADANI.TV.HD | Religious | https://i.imgur.com/8aonQ0v.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/186
-ISLAM CHANNEL BANGLA | Religious | http://172.19.178.178/tv/img/islamchannelbangla.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=4952610274&name=Islam%20Channel%20Bangla&ext=.m3u8
+
+#          DOCUMENTARY & LIFESTYLE
 
 # ==========================================
-#               ALL CHANNELS
+
+Animal Planet HD (S1) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/137
+
+Animal Planet HD (S2) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/118.m3u8
+
+Animal Planet HD (S3) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ANIMAL.PLANET.HD/index.m3u8
+
+Animal Planet HD (S4) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=5948739710&name=Animal%20Planet&ext=.m3u8
+
+Animal Planet HD (S5) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=26&name=ANIMAL%20PLANET%20HD
+
+Discovery HD (S1) | Documentary | https://i.imgur.com/bZpe8af.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/134
+
+Discovery HD (S2) | Documentary | https://i.imgur.com/bZpe8af.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/115.m3u8
+
+Discovery HD (S3) | Documentary | https://i.imgur.com/bZpe8af.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/DISCOVERY.HD/index.m3u8
+
+Discovery HD (S4) | Documentary | https://i.imgur.com/bZpe8af.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=2457477317&name=Discovery&ext=.m3u8
+
+Discovery HD (S5) | Documentary | https://i.imgur.com/bZpe8af.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=22&name=DISCOVERY%20HD
+
+Discovery Science (S1) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/184
+
+Discovery Science (S2) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/123.m3u8
+
+Discovery Science (S3) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6817203578&name=Discovery%20Science&ext=.m3u8
+
+Discovery Turbo | Documentary | http://172.19.178.178/tv/img/discoveryturbo.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9848968731&name=Discovery%20Turbo&ext=.m3u8
+
+History TV18 HD (S1) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/500px-History_Logo.svg.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/140
+
+History TV18 HD (S2) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/500px-History_Logo.svg.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/121.m3u8
+
+History TV18 HD (S3) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/500px-History_Logo.svg.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/HISTORY.TV.18.HD/index.m3u8
+
+History TV18 HD (S4) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/500px-History_Logo.svg.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=5403819273&name=History%20TV18&ext=.m3u8
+
+History TV18 HD (S5) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/500px-History_Logo.svg.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=15&name=HISTORY%20TV%20HD
+
+Investigation Discovery (S1) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/185
+
+Investigation Discovery (S2) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=1585813734&name=Investigation%20Discovery&ext=.m3u8
+
+Nat Geo HD (S1) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/135
+
+Nat Geo HD (S2) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/116.m3u8
+
+Nat Geo HD (S3) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/NATGEO.HD/index.m3u8
+
+Nat Geo HD (S4) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9224289217&name=National%20Geographic&ext=.m3u8
+
+Nat Geo HD (S5) | Documentary | https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=25&name=NATGEO%20HD
+
+Nat Geo Wild HD (S1) | Documentary |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/136
+
+Nat Geo Wild HD (S2) | Documentary |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/117.m3u8
+
+Nat Geo Wild HD (S3) | Documentary |  | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/NATGEO.WILD.HD/index.m3u8
+
+Nat Geo Wild HD (S4) | Documentary |  | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=8207841074&name=Nat%20Geo%20Wild&ext=.m3u8
+
+Nat Geo Wild HD (S5) | Documentary |  | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=23&name=NATGEO%20WILD%20HD
+
+Sony BBC Earth HD (S1) | Documentary | https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/138
+
+Sony BBC Earth HD (S2) | Documentary | https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/119.m3u8
+
+Sony BBC Earth HD (S3) | Documentary | https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SONY.BBC.EARTH.HD/index.m3u8
+
+Sony BBC Earth HD (S4) | Documentary | https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=1833785474&name=Sony%20BBC%20Earth&ext=.m3u8
+
+Sony BBC Earth HD (S5) | Documentary | https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=6&name=SONY%20BBC%20EARTH%20HD
+
+TLC HD (S1) | Lifestyle | https://i.imgur.com/w7W9vqT.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/141
+
+TLC HD (S2) | Lifestyle | https://i.imgur.com/w7W9vqT.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/122.m3u8
+
+TLC HD (S3) | Lifestyle | https://i.imgur.com/w7W9vqT.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/TLC.HD/index.m3u8
+
+TLC HD (S4) | Lifestyle | https://i.imgur.com/w7W9vqT.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=9&name=TLC%20HD
+
+Travel XP HD (S1) | Lifestyle | https://i.imgur.com/HUWEnc5.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/139
+
+Travel XP HD (S2) | Lifestyle | https://i.imgur.com/HUWEnc5.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/120.m3u8
+
+Travel XP HD (S3) | Lifestyle | https://i.imgur.com/HUWEnc5.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/TRAVELXP.HD/index.m3u8
+
+Travel XP HD (S4) | Lifestyle | https://i.imgur.com/HUWEnc5.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=62&name=TRAVEL%20XP
+
+
+
 # ==========================================
-STPORTS345 | Others |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/118
-B4U MOVIES | Others |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/122
-COLOR CIMEPLEX HD | Others |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/160
-B4U MUSIC | Others |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/166
-AKASH 8 | Others |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/175
-TEN CRIKET HD | Others |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/192
-SANGSAD TV HD | Others |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/194
+
+#            INTERNATIONAL NEWS
+
+# ==========================================
+
+Aaj Tak (S1) | News | https://i.imgur.com/JYLmXy4.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/180
+
+Aaj Tak (S2) | News | https://i.imgur.com/JYLmXy4.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/104.m3u8
+
+ABP News (S1) | News | https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/126
+
+ABP News (S2) | News | https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/103.m3u8
+
+Al Jazeera (S1) | News |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/129
+
+Al Jazeera (S2) | News |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/108.m3u8
+
+Al Jazeera (S3) | News |  | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/ALJAZEERA.HD/index.m3u8
+
+Al Jazeera (S4) | News |  | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6661542797&name=Al%20Jazeera&ext=.m3u8
+
+Al Jazeera (S5) | News |  | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=85&name=ALJAZEETA%20HD
+
+ARY News Asia (S1) | News | https://i.imgur.com/R4KtTbJ.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/128
+
+ARY News Asia (S2) | News | https://i.imgur.com/R4KtTbJ.jpg | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/106.m3u8
+
+BBC World News (S1) | News | https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/130
+
+BBC World News (S2) | News | https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/109.m3u8
+
+BBC World News (S3) | News | https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/BBC.NEWS/index.m3u8
+
+BBC World News (S4) | News | https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=55&name=BBC%20NEWS
+
+CGTN News (S1) | News | https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Estrella_TV_Logo_2020.png/500px-Estrella_TV_Logo_2020.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/132
+
+CGTN News (S2) | News | https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Estrella_TV_Logo_2020.png/500px-Estrella_TV_Logo_2020.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/111.m3u8
+
+CNN International (S1) | News | https://i.imgur.com/dfxefQw.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/131
+
+CNN International (S2) | News | https://i.imgur.com/dfxefQw.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/110.m3u8
+
+DW English HD (S1) | News |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/133
+
+DW English HD (S2) | News |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/112.m3u8
+
+DW English HD (S3) | News |  | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/DW.NEWS.HD/index.m3u8
+
+Geo News HD (S1) | News | https://i.imgur.com/Op4EsaB.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/127
+
+Geo News HD (S2) | News | https://i.imgur.com/Op4EsaB.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/105.m3u8
+
+Geo News HD (S3) | News | https://i.imgur.com/Op4EsaB.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/GEO.NEWS.HD/index.m3u8
+
+Geo News HD (S4) | News | https://i.imgur.com/Op4EsaB.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9199438358&name=Geo%20News&ext=.m3u8
+
+Geo News HD (S5) | News | https://i.imgur.com/Op4EsaB.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=90&name=GEO%20NEWS%20HD
+
+NDTV 24x7 (S1) | News | https://dtil.tmsimg.com/assets/s154895_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/181
+
+NDTV 24x7 (S2) | News | https://dtil.tmsimg.com/assets/s154895_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/113.m3u8
+
+NDTV India (S1) | News | https://dtil.tmsimg.com/assets/s157588_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/182
+
+NDTV India (S2) | News | https://dtil.tmsimg.com/assets/s157588_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/114.m3u8
+
+Samaa TV (S1) | News | https://i.imgur.com/r3U4A1P.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/178
+
+Samaa TV (S2) | News | https://i.imgur.com/r3U4A1P.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/107.m3u8
+
+Zee News (S1) | News | https://dtil.tmsimg.com/assets/GNLZZGG0023VWYC.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/189
+
+Zee News (S2) | News | https://dtil.tmsimg.com/assets/GNLZZGG0023VWYC.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/102.m3u8
+
+
+
+# ==========================================
+
+#                  SPORTS
+
+# ==========================================
+
+A Sports HD (S1) | Sports | https://i.imgur.com/EVJuFRs.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/111
+
+A Sports HD (S2) | Sports | https://i.imgur.com/EVJuFRs.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/75.m3u8
+
+A Sports HD (S3) | Sports | https://i.imgur.com/EVJuFRs.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/A.SPORTS.HD/index.m3u8
+
+A Sports HD (S4) | Sports | https://i.imgur.com/EVJuFRs.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=2304607638&name=A%20Sports&ext=.m3u8
+
+A Sports HD (S5) | Sports | https://i.imgur.com/EVJuFRs.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=88&name=A%20SPORTS%20HD
+
+beIN Sports 1 English (S1) | Sports | https://i.imgur.com/Vtk2cGI.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/123
+
+beIN Sports 1 English (S2) | Sports | https://i.imgur.com/Vtk2cGI.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/86.m3u8
+
+beIN Sports 2 English (S1) | Sports | https://i.imgur.com/vUJZSvs.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/124
+
+beIN Sports 2 English (S2) | Sports | https://i.imgur.com/vUJZSvs.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/87.m3u8
+
+beIN Sports HD USA (S1) | Sports | https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bein-sports-us.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/200
+
+beIN Sports HD USA (S2) | Sports | https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bein-sports-us.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/88.m3u8
+
+Eurosport HD (S1) | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/110
+
+Eurosport HD (S2) | Sports |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/73.m3u8
+
+Eurosport HD (S3) | Sports |  | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/EUROSPORTS.HD/index.m3u8
+
+Eurosport HD (S4) | Sports |  | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=40&name=EUROSPORTS%20HD
+
+Geo Super Sports (S1) | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/190
+
+Geo Super Sports (S2) | Sports |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/76.m3u8
+
+NBC Golf HD (S1) | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/121
+
+NBC Golf HD (S2) | Sports |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/93.m3u8
+
+PTV Sports HD (S1) | Sports | https://i.imgur.com/CPm6GHA.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/112
+
+PTV Sports HD (S2) | Sports | https://i.imgur.com/CPm6GHA.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/74.m3u8
+
+PTV Sports HD (S3) | Sports | https://i.imgur.com/CPm6GHA.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/PTV-SPORTS-HD/index.m3u8
+
+PTV Sports HD (S4) | Sports | https://i.imgur.com/CPm6GHA.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=7481145845&name=PTV%20Sports&ext=.m3u8
+
+PTV Sports HD (S5) | Sports | https://i.imgur.com/CPm6GHA.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=92&name=PTV%20SPORTS%20HD
+
+Sky Sports Cricket HD (S1) | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/119
+
+Sky Sports Cricket HD (S2) | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/97.m3u8
+
+Sky Sports Golf HD (S1) | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1322.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/120
+
+Sky Sports Golf HD (S2) | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1322.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/92.m3u8
+
+Sky Sports Premier League (S1) | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1303.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/191
+
+Sky Sports Premier League (S2) | Sports | https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1303.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/90.m3u8
+
+Sony Sports Ten 1 HD (S1) | Sports | https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/100
+
+Sony Sports Ten 1 HD (S2) | Sports | https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/63.m3u8
+
+Sony Sports Ten 1 HD (S3) | Sports | https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SONY.SPORTS.1HD/index.m3u8
+
+Sony Sports Ten 1 HD (S4) | Sports | https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=2490081965&name=Sony%20Sports%20Ten%201&ext=.m3u8
+
+Sony Sports Ten 1 HD (S5) | Sports | https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=74&name=SONY%20SPORTS%201%20HD
+
+Sony Sports Ten 2 HD (S1) | Sports | https://dtil.tmsimg.com/assets/s157592_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/101
+
+Sony Sports Ten 2 HD (S2) | Sports | https://dtil.tmsimg.com/assets/s157592_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/64.m3u8
+
+Sony Sports Ten 2 HD (S3) | Sports | https://dtil.tmsimg.com/assets/s157592_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SONY.SPORTS2.HD/index.m3u8
+
+Sony Sports Ten 2 HD (S4) | Sports | https://dtil.tmsimg.com/assets/s157592_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=9792379878&name=Sony%20Sports%20Ten%202&ext=.m3u8
+
+Sony Sports Ten 2 HD (S5) | Sports | https://dtil.tmsimg.com/assets/s157592_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=29&name=SONY%20SPORTS%202%20HD
+
+Sony Sports Ten 3 HD (S1) | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/102
+
+Sony Sports Ten 3 HD (S2) | Sports |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/65.m3u8
+
+Sony Sports Ten 3 HD (S3) | Sports |  | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SONY.SPORTS.3/index.m3u8
+
+Sony Sports Ten 3 HD (S4) | Sports |  | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=7611191975&name=Sony%20Sports%20Ten%203&ext=.m3u8
+
+Sony Sports Ten 3 HD (S5) | Sports |  | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=30&name=SONY%20SPORTS%203
+
+Sony Sports Ten 4 HD (S1) | Sports | http://172.19.178.178/tv/img/sonysportsten4.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SONY.SPORTS.4/index.m3u8
+
+Sony Sports Ten 4 HD (S2) | Sports | http://172.19.178.178/tv/img/sonysportsten4.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=2651934258&name=Sony%20Sports%20Ten%204&ext=.m3u8
+
+Sony Sports Ten 4 HD (S3) | Sports | http://172.19.178.178/tv/img/sonysportsten4.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=72&name=SONY%20SPORTS%204
+
+Sony Sports Ten 5 HD (S1) | Sports | https://dtil.tmsimg.com/assets/s157593_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/103
+
+Sony Sports Ten 5 HD (S2) | Sports | https://dtil.tmsimg.com/assets/s157593_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/66.m3u8
+
+Sony Sports Ten 5 HD (S3) | Sports | https://dtil.tmsimg.com/assets/s157593_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/SONY-SPORTS.5HD/index.m3u8
+
+Sony Sports Ten 5 HD (S4) | Sports | https://dtil.tmsimg.com/assets/s157593_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=4863335845&name=Sony%20Sports%20Ten%205&ext=.m3u8
+
+Sony Sports Ten 5 HD (S5) | Sports | https://dtil.tmsimg.com/assets/s157593_ld_h15_aa.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=101&name=SONY%20SPORTS%205%20HD
+
+Sports 345 | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/118
+
+SSC Sports 1 HD (S1) | Sports |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/89.m3u8
+
+SSC Sports 1 HD (S2) | Sports |  | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=105&name=SSC%20SPORTS
+
+Star Sports 1 HD (S1) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/104
+
+Star Sports 1 HD (S2) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/67.m3u8
+
+Star Sports 1 HD (S3) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/STAR.SPORTS1.HD/index.m3u8
+
+Star Sports 1 HD (S4) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=8951257437&name=Star%20Sports%201&ext=.m3u8
+
+Star Sports 1 HD (S5) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=2&name=STAR%20SPORTS%201%20HD
+
+Star Sports 1 HD Hindi | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/193
+
+Star Sports 2 HD (S1) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/105
+
+Star Sports 2 HD (S2) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/68.m3u8
+
+Star Sports 2 HD (S3) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/STAR.SPORTS2.HD/index.m3u8
+
+Star Sports 2 HD (S4) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6102064633&name=Star%20Sports%202&ext=.m3u8
+
+Star Sports 2 HD (S5) | Sports | https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=3&name=STAR%20SPORTS%202%20HD
+
+Star Sports 2 HD Hindi (S1) | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/106
+
+Star Sports 2 HD Hindi (S2) | Sports |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/69.m3u8
+
+Star Sports 3 (S1) | Sports | https://i.imgur.com/dbp2Mig.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/109
+
+Star Sports 3 (S2) | Sports | https://i.imgur.com/dbp2Mig.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/72.m3u8
+
+Star Sports 3 (S3) | Sports | https://i.imgur.com/dbp2Mig.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/STAR-SPORTS.3/index.m3u8
+
+Star Sports 3 (S4) | Sports | https://i.imgur.com/dbp2Mig.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=4340463126&name=Star%20Sports%203&ext=.m3u8
+
+Star Sports 3 (S5) | Sports | https://i.imgur.com/dbp2Mig.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=31&name=STAR%20SPORTS%203
+
+Star Sports Select 1 HD (S1) | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/107
+
+Star Sports Select 1 HD (S2) | Sports |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/70.m3u8
+
+Star Sports Select 1 HD (S3) | Sports |  | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/STAR.SPORTS-SEL1.HD/index.m3u8
+
+Star Sports Select 1 HD (S4) | Sports |  | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=4691687277&name=Star%20Sports%20Select%201&ext=.m3u8
+
+Star Sports Select 1 HD (S5) | Sports |  | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=28&name=STAR%20SELECT%201%20HD
+
+Star Sports Select 2 HD (S1) | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/108
+
+Star Sports Select 2 HD (S2) | Sports |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/71.m3u8
+
+Star Sports Select 2 HD (S3) | Sports |  | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/STAR.SPORTS.SEL.2.HD/index.m3u8
+
+Star Sports Select 2 HD (S4) | Sports |  | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=6057082084&name=Star%20Sports%20Select%202&ext=.m3u8
+
+Star Sports Select 2 HD (S5) | Sports |  | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=16&name=STAR%20SPORTS%20SELECT%202%20HD
+
+T Sports Full HD (S1) | Sports | https://i.imgur.com/2JzlorD.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/99
+
+T Sports Full HD (S2) | Sports | https://i.imgur.com/2JzlorD.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/62.m3u8
+
+T Sports Full HD (S3) | Sports | https://i.imgur.com/2JzlorD.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=8525302827&name=T%20Sports&ext=.m3u8
+
+T Sports Full HD (S4) | Sports | https://i.imgur.com/2JzlorD.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=1&name=T%20SPORTS
+
+T Sports HD (S1) | Sports | https://i.imgur.com/2JzlorD.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/98
+
+T Sports HD (S2) | Sports | https://i.imgur.com/2JzlorD.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/61.m3u8
+
+T Sports HD (S3) | Sports | https://i.imgur.com/2JzlorD.png | http://10.252.30.6/api/proxy?url=http://11.11.11.11:8282/T-SPORTS-HD/index.m3u8
+
+T Sports HD (S4) | Sports | https://i.imgur.com/2JzlorD.png | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=8525302827&name=T%20Sports&ext=.m3u8
+
+T Sports HD (S5) | Sports | https://i.imgur.com/2JzlorD.png | http://10.252.30.6/api/proxy?url=http://redforce.live/player.php?stream=1&name=T%20SPORTS
+
+Ten Cricket HD | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/192
+
+TNT Sports 1 HD (S1) | Sports | https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/113
+
+TNT Sports 1 HD (S2) | Sports | https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/77.m3u8
+
+TNT Sports 2 HD (S1) | Sports | https://i.imgur.com/E6pLvOV.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/114
+
+TNT Sports 2 HD (S2) | Sports | https://i.imgur.com/E6pLvOV.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/78.m3u8
+
+TNT Sports 3 HD (S1) | Sports | https://i.imgur.com/LFSMbpN.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/115
+
+TNT Sports 3 HD (S2) | Sports | https://i.imgur.com/LFSMbpN.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/79.m3u8
+
+TNT Sports 4 HD (S1) | Sports | https://i.imgur.com/Am70nWY.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/116
+
+TNT Sports 4 HD (S2) | Sports | https://i.imgur.com/Am70nWY.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/80.m3u8
+
+Unite 8 Sports 1 HD (S1) | Sports | https://dtil.tmsimg.com/assets/GNLZZGG00352H3S.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/95
+
+Unite 8 Sports 1 HD (S2) | Sports | https://dtil.tmsimg.com/assets/GNLZZGG00352H3S.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/138.m3u8
+
+Unite 8 Sports 1 HD (S3) | Sports | https://dtil.tmsimg.com/assets/GNLZZGG00352H3S.png?lock=720x540 | http://10.252.30.6/api/proxy?url=http://172.19.178.180/play.php?id=1979027117&name=Unite8%20Sports%201&ext=.m3u8
+
+Unite 8 Sports 2 HD | Sports |  | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/154
+
+Willow Cricket 2 HD | Sports |  | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/96.m3u8
+
+Willow Cricket HD (S1) | Sports | https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png | http://10.252.30.6/api/proxy?url=http://172.21.22.23:8080/7654321/1234567/117
+
+Willow Cricket HD (S2) | Sports | https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png | http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/95.m3u8
